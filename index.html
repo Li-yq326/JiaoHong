@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>《娇红传》数字人文交互平台</title>
+  <link rel="stylesheet" href="style/main.css">
+
+  <!-- Data files (JS format for file:// compatibility) -->
+  <script src="data/全文本.js"></script>
+  <script src="data/人物数据库.js"></script>
+  <script src="data/诗词数据库.js"></script>
+  <script src="data/全文词频.js"></script>
+  <script src="data/诗词词频.js"></script>
+  <script src="data/时空叙事图谱.js"></script>
+  <script src="data/事件因果图谱.js"></script>
+  <script src="data/隐性叙事线索.js"></script>
+  <script src="data/情感心理分析.js"></script>
+  <script src="data/娇红传数据库.js"></script>
+  <script src="data/人物系统分析.js"></script>
+  <script src="data/文本结构分析.js"></script>
+  <script src="data/词汇语义分析.js"></script>
+  <script src="data/人物诗词对比分析.js"></script>
+  <script src="data/人物情感关系分析.js"></script>
+  <script src="data/实体标注数据库.js"></script>
+</head>
+<body>
+
+<!-- ==================== 加载动画 ==================== -->
+<div id="loading-overlay" class="hidden">
+  <div class="ink-loader">
+    <div class="ink-drop"></div>
+    <div class="ink-drop"></div>
+    <div class="ink-drop"></div>
+    <div class="ink-drop"></div>
+    <div class="ink-drop"></div>
+  </div>
+  <div class="loading-text">墨染云开 · 卷启娇红</div>
+</div>
+
+<!-- ==================== 错误提示 / 数据警告 ==================== -->
+<div id="error-overlay" style="display:none !important;">
+  <div class="error-icon">&#x2622;</div>
+  <div class="error-msg">数据加载失败</div>
+  <button class="retry-btn" id="retry-btn">重试</button>
+</div>
+<div id="data-warning-banner">
+  <span class="dw-icon">&#x26A0;</span>
+  <span class="dw-msg"></span>
+  <button class="dw-close" id="dw-close-btn">&times;</button>
+</div>
+
+<!-- ==================== 导航栏 ==================== -->
+<nav id="nav-bar">
+  <div class="nav-left">
+    <span class="nav-title">《娇红传》数字化</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#home" data-page="home">首页</a></li>
+    <li><a href="#close-reading" data-page="close-reading">文本细读</a></li>
+    <li><a href="#characters" data-page="characters">人物介绍</a></li>
+    <li><a href="#narrative" data-page="narrative">叙事结构</a></li>
+    <li><a href="#intertextuality" data-page="intertextuality">诗词互文</a></li>
+    <li><a href="#findings" data-page="findings">研究发现</a></li>
+  </ul>
+</nav>
+
+<!-- ==================== 首页 Hero ==================== -->
+<section id="page-home" class="page active">
+  <div class="hero-content">
+    <div class="hero-title">《娇红传》古籍数字化研究平台</div>
+    <div class="hero-subtitle">鸳鸯已去 红笺犹温</div>
+    <a href="#close-reading" class="hero-btn">启·娇红记</a>
+  </div>
+</section>
+
+<!-- ==================== 模块1: 文本细读 ==================== -->
+<section id="page-close-reading" class="page">
+  <div class="module-header">
+    <div class="module-title-area">
+      <div class="page-header">文本细读</div>
+      <div class="research-question">《娇红传》的核心叙事母题是什么？</div>
+      <div class="research-purpose">细读原文，标注关键词频与笺注</div>
+    </div>
+    <div class="logic-hint">← 研究起点 · 从文本出发</div>
+  </div>
+  <div class="entity-filter-bar">
+    <div class="ef-bar">
+      <button class="ef-tab" data-type="人物">人物</button>
+      <button class="ef-tab" data-type="诗词">诗词</button>
+      <button class="ef-tab" data-type="地点">地点</button>
+      <span class="ef-status"></span>
+    </div>
+    <div class="ef-dropdown" id="ef-dropdown"></div>
+  </div>
+  <div class="text-content-wrap" id="text-content"></div>
+</section>
+
+<!-- ==================== 模块2: 人物介绍 ==================== -->
+<section id="page-characters" class="page">
+  <div class="module-header">
+    <div class="module-title-area">
+      <div class="page-header">人物介绍</div>
+      <div class="research-question">申纯与王娇娘的关系如何演变？</div>
+      <div class="research-purpose">分析人物网络、身份与小传</div>
+    </div>
+    <div class="logic-hint">← 续文本出场人物 · 人物关系驱动情节</div>
+  </div>
+  <div class="characters-layout">
+    <!-- 左栏：人物卡片列表（上下折叠） + 人物侧边栏 -->
+    <div class="char-left-panel">
+      <div class="nav-section collapsed" id="char-list-section">
+        <div class="nav-section-title">
+          <span>人物列表</span>
+          <button class="nav-collapse-btn">▶</button>
+        </div>
+        <div class="nav-section-body" id="char-cards-container"></div>
+      </div>
+      <div class="char-detail-view" id="char-detail-view" style="display:none;">
+        <div class="char-detail-view-content" id="char-detail-view-content"></div>
+      </div>
+    </div>
+    <!-- 中栏：力导向关系图 -->
+    <div class="char-graph-panel">
+      <div class="graph-header">
+        <span class="graph-title">人物关系图谱</span>
+        <button class="graph-reset-btn" id="relation-reset-btn">复原</button>
+      </div>
+      <div id="relation-graph"></div>
+    </div>
+    <!-- 右栏：分析面板 -->
+    <div class="char-analysis-panel">
+      <!-- 关系排行 -->
+      <div class="analysis-section">
+        <div class="analysis-section-title">互动排行</div>
+        <div class="relation-rank-note" style="font-size:12px;color:#888;margin-bottom:8px;padding:0 4px;">关系强度计算规则：直接互动 +1，间接互动 +0.5</div>
+        <div id="panel-ranking"><div class="panel-placeholder">点击人物节点查看互动排行</div></div>
+      </div>
+      <!-- 路径查找 -->
+      <div class="analysis-section">
+        <div class="analysis-section-title">路径查找</div>
+        <div class="path-finder-controls">
+          <select id="path-source"><option value="">选择起点</option></select>
+          <span class="path-arrow">→</span>
+          <select id="path-target"><option value="">选择终点</option></select>
+          <button class="path-compare-toggle" id="path-compare-btn" style="display:none;">显示情感最密切路径</button>
+        </div>
+        <div id="path-result" class="path-result-placeholder">请选择起点和终点</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 模块3: 叙事结构 ==================== -->
+<section id="page-narrative" class="page">
+  <div class="module-header">
+    <div class="module-title-area">
+      <div class="page-header">叙事结构</div>
+      <div class="research-question">情节如何推进？时空如何分布？</div>
+      <div class="research-purpose">追踪因果链、时空轨迹与隐性线索</div>
+    </div>
+    <div class="logic-hint">← 人物关系驱动情节发展</div>
+  </div>
+  <div class="knowledge-layout">
+    <!-- 子标签栏 -->
+    <div class="narrative-subtabs">
+      <div class="n-subtab active" data-view="causality-view">事件因果</div>
+      <div class="n-subtab" data-view="implicit-view">隐性线索</div>
+    </div>
+    <!-- 时空叙事视图已删除 -->
+    <!-- 事件因果视图 -->
+    <div class="knowledge-view active" id="causality-view">
+      <div class="causality-layout">
+        <div class="causality-left-panel">
+          <div class="nav-section">
+            <div class="nav-section-title">
+              <span>因果链导航</span>
+              <button class="nav-collapse-btn">▼</button>
+            </div>
+            <div class="nav-section-body" id="causality-chain-nav"></div>
+          </div>
+        </div>
+        <div class="causality-center-panel" id="causality-detail">
+          <div class="chain-placeholder">请从左侧选择一条因果链</div>
+        </div>
+        <div class="causality-right-panel">
+          <div class="graph-header">
+            <span class="graph-title">因果关系图</span>
+            <button class="graph-reset-btn" id="causality-show-all">显示全部</button>
+          </div>
+          <div id="causality-graph"></div>
+        </div>
+      </div>
+    </div>
+    <!-- 隐性线索视图 -->
+    <div class="knowledge-view" id="implicit-view">
+      <div class="knowledge-viz" id="implicit-container"></div>
+    </div>
+    <!-- 叙事网络视图、情感弧线视图已删除 -->
+  </div>
+</section>
+
+<!-- ===== 叙事网络子图弹窗已删除 ===== -->
+
+<!-- ==================== 模块4: 诗词互文 ==================== -->
+<section id="page-intertextuality" class="page">
+  <div class="module-header">
+    <div class="module-title-area">
+      <div class="page-header">诗词互文</div>
+      <div class="research-question">诗词如何参与叙事？二人风格有何差异？</div>
+      <div class="research-purpose">意象系统、人物对比与互文网络</div>
+    </div>
+    <div class="logic-hint">← 叙事中的诗词节点</div>
+  </div>
+  <div class="poem-analysis-layout">
+    <div class="poem-analysis-subtabs">
+      <div class="pa-subtab active" data-pa-view="imagery-view">意象系统</div>
+      <div class="pa-subtab" data-pa-view="comparison-view">对比分析</div>
+      <div class="pa-subtab" data-pa-view="flow-view">意象流变</div>
+    </div>
+    <div class="pa-view active" id="imagery-view">
+      <div class="knowledge-viz poem-stats-viz" id="poemstats-container"></div>
+    </div>
+    <div class="pa-view" id="comparison-view">
+      <div class="knowledge-viz comparison-viz" id="comparison-container"></div>
+    </div>
+    <div class="pa-view" id="flow-view">
+      <div class="knowledge-viz flow-viz" id="flow-container"></div>
+    </div>
+    <!-- 共现网络视图已删除 -->
+  </div>
+</section>
+
+<!-- ==================== 模块5: 研究发现 ==================== -->
+<section id="page-findings" class="page">
+  <div class="module-header">
+    <div class="module-title-area">
+      <div class="page-header">研究发现</div>
+      <div class="research-question">数据揭示的总体规律是什么？</div>
+      <div class="research-purpose">汇总量化结论与核心洞察</div>
+    </div>
+    <div class="logic-hint">← 各模块分析成果汇总 · 研究终点</div>
+  </div>
+  <!-- ===== 核心发现卡片 ===== -->
+  <div class="home-findings">
+    <div class="hf-header">
+      <span class="hf-header-line"></span>
+      <span class="hf-header-text">核心发现概览</span>
+      <span class="hf-header-line"></span>
+    </div>
+    <div class="hf-toolbar">
+      <div class="hf-sort-controls">
+        <span class="hf-sort-label">排序：</span>
+        <select class="hf-sort-select" id="hf-sort-select">
+          <option value="default">默认排序</option>
+          <option value="rhythm">叙事节奏</option>
+          <option value="emotion">情感轨迹</option>
+          <option value="character">人物关系</option>
+          <option value="poem">诗词特色</option>
+          <option value="imagery">意象系统</option>
+          <option value="implicit">隐性叙事</option>
+        </select>
+      </div>
+      <div class="hf-actions">
+        <span class="hf-action-hint">拖拽卡片可调整顺序</span>
+        <button class="hf-reset-btn" id="hf-reset-btn" title="重置排序">⟲ 重置</button>
+      </div>
+    </div>
+    <div class="hf-grid" id="hf-grid"></div>
+  </div>
+
+  <!-- Bookmark toast -->
+  <div id="hf-toast" class="hf-toast"></div>
+
+  <div id="findings-container"></div>
+  <!-- 颜色与情感关联分析已删除 -->
+</section>
+
+<!-- ==================== 鸳鸯纹分割线 ==================== -->
+<div class="mandarin-duck-divider">
+  <span class="duck-line"></span>
+  <span class="duck-symbol"></span>
+  <span class="duck-line"></span>
+</div>
+
+<!-- ==================== 页脚 ==================== -->
+<footer id="footer">
+  《娇红传》数字人文交互平台 &copy; 2026 &nbsp;|&nbsp; 数据来源：北宋《娇红传》古籍整理
+</footer>
+
+<!-- ==================== 笺注卡片弹出层 ==================== -->
+<div class="poem-note-overlay" id="poem-note-overlay">
+  <div class="poem-note-card"></div>
+</div>
+
+<!-- ==================== 互动详情弹出层 ==================== -->
+<div class="interaction-overlay" id="interaction-overlay">
+  <div class="interaction-card" id="interaction-card"></div>
+</div>
+
+<!-- ==================== 人物详情弹出层 ==================== -->
+<div class="char-detail-overlay" id="char-detail-overlay">
+  <div class="char-detail-card" id="char-detail-card">
+    <button class="char-detail-close" onclick="closeCharacterDetail()">&times;</button>
+    <div class="char-detail-inner" id="char-detail-inner"></div>
+  </div>
+</div>
+
+<button class="back-to-top" id="back-to-top" title="回到顶部">↟</button>
+
+<!-- ==================== CDN 可视化库 + 本地回退 ==================== -->
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script>window.d3Ready = typeof d3 !== 'undefined';</script>
+<script>
+// Fallback if CDN unavailable
+window.addEventListener('load', function() {
+  if (typeof d3 === 'undefined') {
+    var s = document.createElement('script');
+    s.onload = function() { window.d3Ready = true; };
+    s.src = 'js/d3.v7.min.js';
+    document.body.appendChild(s);
+  }
+});
+</script>
+
+<!-- ==================== 主脚本 ==================== -->
+<script src="js/main.js"></script>
+
+</body>
+</html>

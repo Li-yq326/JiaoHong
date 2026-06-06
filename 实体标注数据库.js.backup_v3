@@ -1,0 +1,7999 @@
+window.DATA = window.DATA || {};
+window.DATA["人物实体标注"] = {
+  "work": "娇红传",
+  "version": "1.0",
+  "total_paragraphs": 262,
+  "entities": {
+    "jhj-01": {
+      "name": "申纯",
+      "aliases": [
+        "申纯",
+        "申生",
+        "厚卿",
+        "三哥",
+        "三兄",
+        "生",
+        "纯"
+      ]
+    },
+    "jhj-02": {
+      "name": "王娇娘",
+      "aliases": [
+        "王娇娘",
+        "娇娘",
+        "娇",
+        "百一姐",
+        "莹卿"
+      ]
+    },
+    "jhj-03": {
+      "name": "王通判",
+      "aliases": [
+        "王通判",
+        "舅",
+        "王通判"
+      ]
+    },
+    "jhj-04": {
+      "name": "王通判之妻",
+      "aliases": [
+        "王通判之妻",
+        "妗",
+        "夫人"
+      ]
+    },
+    "jhj-05": {
+      "name": "飞红",
+      "aliases": [
+        "飞红",
+        "红",
+        "红娘子"
+      ]
+    },
+    "jhj-06": {
+      "name": "善父",
+      "aliases": [
+        "善父",
+        "舍"
+      ]
+    },
+    "jhj-07": {
+      "name": "申纶",
+      "aliases": [
+        "申纶",
+        "兄纶",
+        "二哥"
+      ]
+    },
+    "jhj-08": {
+      "name": "小慧",
+      "aliases": [
+        "小慧",
+        "慧"
+      ]
+    },
+    "jhj-09": {
+      "name": "湘娥",
+      "aliases": [
+        "湘娥"
+      ]
+    },
+    "jhj-10": {
+      "name": "绿英",
+      "aliases": [
+        "绿英"
+      ]
+    },
+    "jhj-11": {
+      "name": "兰兰",
+      "aliases": [
+        "兰兰"
+      ]
+    },
+    "jhj-12": {
+      "name": "丁怜怜",
+      "aliases": [
+        "丁怜怜",
+        "怜怜"
+      ]
+    },
+    "jhj-13": {
+      "name": "陈仲游",
+      "aliases": [
+        "陈仲游",
+        "仲游"
+      ]
+    },
+    "jhj-14": {
+      "name": "帅子",
+      "aliases": [
+        "帅子",
+        "帅府幼子"
+      ]
+    },
+    "jhj-17": {
+      "name": "帅府",
+      "aliases": [
+        "帅府",
+        "帅节使",
+        "节度"
+      ]
+    },
+    "jhj-16": {
+      "name": "前任州官子妇",
+      "aliases": [
+        "前任州官子妇",
+        "鬼魅",
+        "妖"
+      ]
+    },
+    "jhj-15": {
+      "name": "申纯父母",
+      "aliases": [
+        "申纯父母",
+        "大人",
+        "府君"
+      ]
+    }
+  },
+  "annotations": {
+    "1": [
+      {
+        "entity_id": "jhj-01",
+        "name": "申纯",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "厚卿",
+        "start": 3,
+        "end": 5
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 86,
+        "end": 87,
+        "context": "...月余，因适邻郡母舅王通判，信宿而至..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "王通判",
+        "start": 87,
+        "end": 90
+      }
+    ],
+    "2": [
+    ],
+    "5": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生既至，因入谒舅。..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 7,
+        "end": 8,
+        "context": "生既至，因入谒舅。舅见之，遂引生..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 9,
+        "end": 10,
+        "context": "...既至，因入谒舅。舅见之，遂引生至中..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 15,
+        "end": 16,
+        "context": "...舅。舅见之，遂引生至中堂，妗出见，..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 20,
+        "end": 21,
+        "context": "...，遂引生至中堂，妗出见，生进拜毕，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 24,
+        "end": 25,
+        "context": "...至中堂，妗出见，生进拜毕，就位。舅..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 32,
+        "end": 33,
+        "context": "...生进拜毕，就位。舅有一子名善父，年..."
+      },
+      {
+        "entity_id": "jhj-06",
+        "name": "善父",
+        "start": 37,
+        "end": 39
+      },
+      {
+        "entity_id": "jhj-06",
+        "name": "舍",
+        "start": 46,
+        "end": 47,
+        "context": "...父，年七岁，一名舍，舅因呼善父出拜..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 48,
+        "end": 49,
+        "context": "...年七岁，一名舍，舅因呼善父出拜。再..."
+      },
+      {
+        "entity_id": "jhj-06",
+        "name": "善父",
+        "start": 51,
+        "end": 53
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 60,
+        "end": 62
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 63,
+        "end": 65
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 71,
+        "end": 73
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 76,
+        "end": 77,
+        "context": "...良久，飞红附耳语妗，以娇娘未经妆为..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 79,
+        "end": 81
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 87,
+        "end": 88,
+        "context": "...娇娘未经妆为言，妗因怒曰：“三哥家..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "三哥",
+        "start": 93,
+        "end": 95
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 99,
+        "end": 100,
+        "context": "...：“三哥家人也（生第三），出见何害..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 110,
+        "end": 111,
+        "context": "...），出见何害？”生闻之，因曰：“百..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "百一姐",
+        "start": 118,
+        "end": 121
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 122,
+        "end": 123,
+        "context": "...因曰：“百一姐（娇第一百）无他故，..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 137,
+        "end": 138,
+        "context": "...故，姑俟何如？”妗因笑曰：“适方出..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "三哥",
+        "start": 157,
+        "end": 159
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 181,
+        "end": 182,
+        "context": "...侍女促之。顷刻，娇自左掖出拜，双鬟..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 211,
+        "end": 212,
+        "context": "...施，而天然殊莹。生起见之，不觉自失..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 225,
+        "end": 226,
+        "context": "...觉自失。叙礼竟，娇因立妗右。生熟视..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 228,
+        "end": 229,
+        "context": "...。叙礼竟，娇因立妗右。生熟视，愈觉..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 231,
+        "end": 232,
+        "context": "...竟，娇因立妗右。生熟视，愈觉绝色，..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 250,
+        "end": 251,
+        "context": "...心荡，不自禁制。妗笑曰：“三哥远来..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "三哥",
+        "start": 255,
+        "end": 257
+      },
+      {
+        "entity_id": "jhj-06",
+        "name": "舍",
+        "start": 264,
+        "end": 265,
+        "context": "...哥远来劳苦，宜就舍少息。”因室之于..."
+      }
+    ],
+    "6": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生归馆后，功名之心..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 16,
+        "end": 18
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 39,
+        "end": 40,
+        "context": "...语，故常意属焉。舅妗皆以生久不相见..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 40,
+        "end": 41,
+        "context": "...，故常意属焉。舅妗皆以生久不相见，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 43,
+        "end": 44,
+        "context": "...意属焉。舅妗皆以生久不相见，款留备..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 54,
+        "end": 55,
+        "context": "...相见，款留备至。生亦自幸其相留，冀..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 70,
+        "end": 72
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 78,
+        "end": 79,
+        "context": "...娇娘也。平尝出入舅家，周旋堂庑，虽..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 91,
+        "end": 92,
+        "context": "...堂庑，虽终日得与娇游，从未尝敢妄一..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 105,
+        "end": 106,
+        "context": "...敢妄一邪言相及。生因察其动静，见娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 113,
+        "end": 114,
+        "context": "...生因察其动静，见娇言笑举止，常有疑..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 128,
+        "end": 129,
+        "context": "...有疑猜不足之状。生知其赋情特甚也，..."
+      }
+    ],
+    "7": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 3,
+        "end": 4,
+        "context": "一夕，娇晚绣红窗下，倚床..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 6,
+        "end": 7,
+        "context": "一夕，娇晚绣红窗下，倚床视荼䕷..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 22,
+        "end": 23,
+        "context": "...䕷花，久不移目。生轻步踵其后，娇不..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 29,
+        "end": 30,
+        "context": "...。生轻步踵其后，娇不知也，因浩然长..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 40,
+        "end": 41,
+        "context": "...也，因浩然长叹。生知其有所思，因低..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 75,
+        "end": 76,
+        "context": "...乎？将有约乎？”娇不答，良久乃曰：..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 106,
+        "end": 107,
+        "context": "...人，兄觉之乎？”生知娇以他辞相拒，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 108,
+        "end": 109,
+        "context": "...兄觉之乎？”生知娇以他辞相拒，因应..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 126,
+        "end": 127,
+        "context": "...：“春寒固也。”娇正视逡巡引去。生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 134,
+        "end": 135,
+        "context": "...娇正视逡巡引去。生独归室无聊，乃书..."
+      }
+    ],
+    "8": [
+    ],
+    "11": [
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 13,
+        "end": 15
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 20,
+        "end": 21,
+        "context": "...，申生言稍涉邪，娇则凝袂正色，若将..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 33,
+        "end": 34,
+        "context": "...色，若将不可犯。生虽慕其美丽，然见..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 50,
+        "end": 51,
+        "context": "...其不相领略，以谓娇年幼情简，不谙世..."
+      }
+    ],
+    "12": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 3,
+        "end": 4,
+        "context": "一日，舅有他甥至，舅妗亦..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 9,
+        "end": 10,
+        "context": "...日，舅有他甥至，舅妗亦留之。至晩，..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 10,
+        "end": 11,
+        "context": "...，舅有他甥至，舅妗亦留之。至晩，舅..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 18,
+        "end": 19,
+        "context": "...妗亦留之。至晩，舅开宴，申生预坐。..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 22,
+        "end": 24
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 31,
+        "end": 32,
+        "context": "...生预坐。酒至半，妗起酌酒劝它甥，舅..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 39,
+        "end": 40,
+        "context": "...妗起酌酒劝它甥，舅将酣，娇时陪立妗..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 43,
+        "end": 44,
+        "context": "...劝它甥，舅将酣，娇时陪立妗后之，令..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 47,
+        "end": 48,
+        "context": "...舅将酣，娇时陪立妗后之，令溢觞，酒..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 58,
+        "end": 59,
+        "context": "...，令溢觞，酒至，生力辞。妗曰：“子..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 62,
+        "end": 63,
+        "context": "...，酒至，生力辞。妗曰：“子素能饮，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 81,
+        "end": 82,
+        "context": "...能为我开怀乎？”生辞以失志功名，且..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 102,
+        "end": 103,
+        "context": "...醉甚，不能复加。妗未答，娇因参言其..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 106,
+        "end": 107,
+        "context": "...能复加。妗未答，娇因参言其后曰：“..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "三兄",
+        "start": 115,
+        "end": 117
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 132,
+        "end": 133,
+        "context": "...力矣，姑止此。”妗因辍瓶授觞，生再..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 139,
+        "end": 140,
+        "context": "...”妗因辍瓶授觞，生再拜而饮，因喜不..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 154,
+        "end": 155,
+        "context": "...喜不自胜。既毕，妗退步酌酒劝舅。申..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 160,
+        "end": 161,
+        "context": "...毕，妗退步酌酒劝舅。申生之前烛烬长..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 162,
+        "end": 164
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 172,
+        "end": 173,
+        "context": "...之前烛烬长而暗，娇因促步至烛前，以..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 189,
+        "end": 190,
+        "context": "...手弹烛，因流视语生曰：“非妾，则兄..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 203,
+        "end": 204,
+        "context": "...，则兄醉甚矣。”生谢曰：“此恩当铭..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 216,
+        "end": 217,
+        "context": "...此恩当铭肺腑。”娇微笑曰：“此非恩..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 228,
+        "end": 229,
+        "context": "...：“此非恩乎？”生曰：“意重于此矣..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 243,
+        "end": 244,
+        "context": "...此矣。”语未毕，妗因索水涤觞，娇乃..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 250,
+        "end": 251,
+        "context": "...，妗因索水涤觞，娇乃引去。自此，生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 258,
+        "end": 259,
+        "context": "...娇乃引去。自此，生复留意。"
+      }
+    ],
+    "13": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 3,
+        "end": 4,
+        "context": "一夕，娇独坐于堂侧惜花轩..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 14,
+        "end": 15,
+        "context": "...于堂侧惜花轩内。生偶至座侧，见娇凭..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 21,
+        "end": 22,
+        "context": "...。生偶至座侧，见娇凭阑无语。徙倚沉..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 47,
+        "end": 48,
+        "context": "...数本，欲开未开，生因为二绝以戏之。"
+      }
+    ],
+    "14": [
+    ],
+    "17": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生援笔写此二诗以示..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 9,
+        "end": 10,
+        "context": "...援笔写此二诗以示娇。娇巡檐展诵，倾..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 11,
+        "end": 12,
+        "context": "...写此二诗以示娇。娇巡檐展诵，倾环低..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 46,
+        "end": 47,
+        "context": "...，如道人意中事。生又挥毫作喜迁莺词..."
+      }
+    ],
+    "18": [
+    ],
+    "21": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 0,
+        "end": 1,
+        "context": "娇览之未毕，忽闻妗..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 8,
+        "end": 9,
+        "context": "娇览之未毕，忽闻妗语声，娇乃携此词..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 12,
+        "end": 13,
+        "context": "...毕，忽闻妗语声，娇乃携此词并前二诗..."
+      }
+    ],
+    "22": [
+    ],
+    "24": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 4,
+        "end": 5,
+        "context": "后二日，舅他出，娇因至生卧..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 8,
+        "end": 9,
+        "context": "后二日，舅他出，娇因至生卧室，见东..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 11,
+        "end": 12,
+        "context": "...，舅他出，娇因至生卧室，见东窗有点..."
+      },
+      {
+        "entity_id": "jhj-06",
+        "name": "舍",
+        "start": 40,
+        "end": 41,
+        "context": "...，踌躇玩味，不忍舍去，知生之属意有..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 44,
+        "end": 45,
+        "context": "...味，不忍舍去，知生之属意有在，乃濡..."
+      }
+    ],
+    "25": [
+    ],
+    "27": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生归，见娇所和诗，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 4,
+        "end": 5,
+        "context": "生归，见娇所和诗，愿得之心..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 28,
+        "end": 29,
+        "context": "...惟求间便，以感动娇。然娇或对或否，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 31,
+        "end": 32,
+        "context": "...便，以感动娇。然娇或对或否，或相亲..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 47,
+        "end": 48,
+        "context": "...亲昵，或相违背。生不测其意，莫得而..."
+      }
+    ],
+    "28": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 3,
+        "end": 4,
+        "context": "一日，舅妗开宴，自午至暮..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 4,
+        "end": 5,
+        "context": "一日，舅妗开宴，自午至暮。..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 16,
+        "end": 17,
+        "context": "...自午至暮。酒散，舅妗起归舍，生独危..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 17,
+        "end": 18,
+        "context": "...午至暮。酒散，舅妗起归舍，生独危坐..."
+      },
+      {
+        "entity_id": "jhj-06",
+        "name": "舍",
+        "start": 20,
+        "end": 21,
+        "context": "...。酒散，舅妗起归舍，生独危坐堂中，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 22,
+        "end": 23,
+        "context": "...散，舅妗起归舍，生独危坐堂中，欲即..."
+      },
+      {
+        "entity_id": "jhj-06",
+        "name": "舍",
+        "start": 32,
+        "end": 33,
+        "context": "...危坐堂中，欲即外舍。俄而娇至筵所，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 36,
+        "end": 37,
+        "context": "...，欲即外舍。俄而娇至筵所，抽左髻钿..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 55,
+        "end": 56,
+        "context": "...匀博山，理余香。生因曰：“夜分人寝..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 71,
+        "end": 72,
+        "context": "...寝矣，安用此？”娇曰：“香贵长存，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 89,
+        "end": 90,
+        "context": "...可以夜深弃之？”生又继之曰：“篆灰..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 104,
+        "end": 105,
+        "context": "...篆灰有心足矣。”娇不答，乃行近堂阶..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 143,
+        "end": 144,
+        "context": "...夜漏之深浅，乃顾生曰：“月以至此，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 157,
+        "end": 158,
+        "context": "...至此，夜几许？”生亦起，下阶瞻望星..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 197,
+        "end": 198,
+        "context": "...，如此良夜何？”娇曰：“东坡钟情何..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 210,
+        "end": 211,
+        "context": "...坡钟情何厚也？”生曰：“奇美特异者..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 236,
+        "end": 237,
+        "context": "...以此诮东坡也？”娇曰：“兄出此言，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 260,
+        "end": 261,
+        "context": "...于我何独无之？”生曰：“然则实有也..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 297,
+        "end": 298,
+        "context": "...乎？”言情颇狎。娇因促步下阶，逼生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 305,
+        "end": 306,
+        "context": "...娇因促步下阶，逼生曰：“凡谓织女银..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 321,
+        "end": 322,
+        "context": "...银河，何在也？”生见娇之骤近，怳然..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 323,
+        "end": 324,
+        "context": "...，何在也？”生见娇之骤近，怳然自失..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 342,
+        "end": 343,
+        "context": "...及即对。俄闻户内妗问娇寝未，娇乃遁..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 344,
+        "end": 345,
+        "context": "...对。俄闻户内妗问娇寝未，娇乃遁去。"
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 348,
+        "end": 349,
+        "context": "...户内妗问娇寝未，娇乃遁去。"
+      }
+    ],
+    "29": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 3,
+        "end": 4,
+        "context": "次日，生追忆昨夕之事，自..."
+      }
+    ],
+    "30": [
+    ],
+    "32": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 5,
+        "end": 6,
+        "context": "次日晨起，生入揖妗，既出，遇..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 8,
+        "end": 9,
+        "context": "次日晨起，生入揖妗，既出，遇娇于堂..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 14,
+        "end": 15,
+        "context": "...入揖妗，既出，遇娇于堂西小阁中。娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 22,
+        "end": 23,
+        "context": "...娇于堂西小阁中。娇时对镜画眉未终，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 31,
+        "end": 32,
+        "context": "...时对镜画眉未终，生近前谓之曰：“兰..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 50,
+        "end": 51,
+        "context": "...烬邪？烛花也？”娇曰：“灯花耳，妾..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 70,
+        "end": 71,
+        "context": "...之，近方得之。”生曰：“若是，则愿..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 89,
+        "end": 90,
+        "context": "...半丐我书家信。”娇遂首肯，令生分其..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 95,
+        "end": 96,
+        "context": "...。”娇遂首肯，令生分其半。生举手分..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 100,
+        "end": 101,
+        "context": "...肯，令生分其半。生举手分煤，油污其..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 113,
+        "end": 114,
+        "context": "...，油污其指，因请娇曰：“子宜分以遗..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 131,
+        "end": 132,
+        "context": "...，何重劳客耶？”娇曰：“既许君矣，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 154,
+        "end": 155,
+        "context": "...以指决煤之半以赠生，因牵生衣拭指污..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 158,
+        "end": 159,
+        "context": "...之半以赠生，因牵生衣拭指污处，曰：..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 181,
+        "end": 182,
+        "context": "...可作无事人耶？”生笑曰：“敢不留以..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 194,
+        "end": 195,
+        "context": "...敢不留以为贽？”娇因变色曰：“妾无..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 212,
+        "end": 213,
+        "context": "...意，君何戏我？”生见娇色变，恐妗知..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 214,
+        "end": 215,
+        "context": "...君何戏我？”生见娇色变，恐妗知之，..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 219,
+        "end": 220,
+        "context": "...”生见娇色变，恐妗知之，因趋出，珍..."
+      }
+    ],
+    "33": [
+    ],
+    "36": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 3,
+        "end": 4,
+        "context": "自后，生心揺动特甚，不能..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 34,
+        "end": 35,
+        "context": "...，思欲履危道以实娇心而未获。"
+      }
+    ],
+    "37": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 8,
+        "end": 9,
+        "context": "一日，暮春小寒，娇方拥炉独坐。生自..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 15,
+        "end": 16,
+        "context": "...，娇方拥炉独坐。生自外折梨花一枝入..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 26,
+        "end": 27,
+        "context": "...折梨花一枝入来，娇不起顾生。生乃掷..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 30,
+        "end": 31,
+        "context": "...枝入来，娇不起顾生。生乃掷花于地，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 32,
+        "end": 33,
+        "context": "...来，娇不起顾生。生乃掷花于地，娇惊..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 39,
+        "end": 40,
+        "context": "...。生乃掷花于地，娇惊视徐起，以手拾..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 51,
+        "end": 52,
+        "context": "...起，以手拾花，询生曰：“兄何弃掷此..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 64,
+        "end": 65,
+        "context": "...何弃掷此花也？”生曰：“花泪盈晕，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 84,
+        "end": 85,
+        "context": "...何在，故弃之。”娇曰：“东皇故自有..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 114,
+        "end": 115,
+        "context": "...兄何索之深也？”生曰：“已荷重诺无..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 126,
+        "end": 127,
+        "context": "...已荷重诺无悔。”娇笑曰：“将何诺？..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 136,
+        "end": 137,
+        "context": "...曰：“将何诺？”生曰：“试思之。”..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 145,
+        "end": 146,
+        "context": "...曰：“试思之。”娇不答，因谓生曰：..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 151,
+        "end": 152,
+        "context": "...。”娇不答，因谓生曰：“风差劲，可..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 166,
+        "end": 167,
+        "context": "...，可坐此共火。”生欣然即席，与娇偶..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 173,
+        "end": 174,
+        "context": "...”生欣然即席，与娇偶坐，相去仅尺余..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 183,
+        "end": 184,
+        "context": "...坐，相去仅尺余。娇因抚生背曰：“兄..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 186,
+        "end": 187,
+        "context": "...去仅尺余。娇因抚生背曰：“兄衣厚否..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 205,
+        "end": 206,
+        "context": "...寒威相凌逼也。”生恍然曰：“能念我..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 225,
+        "end": 226,
+        "context": "...不念我断肠耶？”娇笑曰：“何事断肠..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 243,
+        "end": 244,
+        "context": "...妾当为兄谋之。”生曰：“无戏言，我..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 375,
+        "end": 376,
+        "context": "...，子无苦戏我。”娇因慨然良久，曰：..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 487,
+        "end": 488,
+        "context": "...，当以死谢君。”生曰：“子果有志，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 502,
+        "end": 503,
+        "context": "...志，则以策我。”娇未及答，俄然舅自..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 509,
+        "end": 510,
+        "context": "...”娇未及答，俄然舅自外至，生因起出..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 514,
+        "end": 515,
+        "context": "...，俄然舅自外至，生因起出迎舅，娇乃..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 519,
+        "end": 520,
+        "context": "...外至，生因起出迎舅，娇乃反室，不可..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 521,
+        "end": 522,
+        "context": "...，生因起出迎舅，娇乃反室，不可再语..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 531,
+        "end": 532,
+        "context": "...反室，不可再语。生乃赋石州引词以记..."
+      }
+    ],
+    "38": [
+    ],
+    "41": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 5,
+        "end": 6,
+        "context": "又越两日，生凌晨起，揽衣向堂..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 31,
+        "end": 32,
+        "context": "...视井檐。不知此时娇亦起，在隔窗内理..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 43,
+        "end": 44,
+        "context": "...在隔窗内理妆矣。生诵东坡诗曰：“为..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 68,
+        "end": 69,
+        "context": "...容残梦到江南。”娇闻之，自窗内呼生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 76,
+        "end": 77,
+        "context": "...娇闻之，自窗内呼生曰：“君有乡闾之..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 89,
+        "end": 90,
+        "context": "...有乡闾之念乎？”生因窥窗语娇曰：“..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 94,
+        "end": 95,
+        "context": "...乎？”生因窥窗语娇曰：“衷肠断尽，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 114,
+        "end": 115,
+        "context": "...意，只得归矣。”娇曰：“君果诞妾邪..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 139,
+        "end": 140,
+        "context": "...前委罪之深也？”生因笑曰：“予岂无..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 165,
+        "end": 166,
+        "context": "...然则若何谋之？”娇曰：今日间人众，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 248,
+        "end": 249,
+        "context": "...，当与君会也。”生闻之，欣然自得，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 287,
+        "end": 288,
+        "context": "...浸润，不复可期。生怅恨不已，因作玉..."
+      }
+    ],
+    "42": [
+    ],
+    "45": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生晨起会娇于妗所，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 4,
+        "end": 5,
+        "context": "生晨起会娇于妗所，因共至中..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 6,
+        "end": 7,
+        "context": "生晨起会娇于妗所，因共至中堂，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 23,
+        "end": 24,
+        "context": "...以夜所缀词示之。娇低声笑曰：“好事..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 56,
+        "end": 57,
+        "context": "...别图之。”是日，生侍舅从邻家饮，至..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 58,
+        "end": 59,
+        "context": "...之。”是日，生侍舅从邻家饮，至暮醉..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 71,
+        "end": 72,
+        "context": "...，至暮醉归，且思娇早间别图之言，疑..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 80,
+        "end": 81,
+        "context": "...早间别图之言，疑娇之不复至也，又沉..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 93,
+        "end": 94,
+        "context": "...也，又沉醉睡熟。娇潜步至窗外，低声..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 103,
+        "end": 104,
+        "context": "...步至窗外，低声呼生者数次，生不之觉..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 108,
+        "end": 109,
+        "context": "...低声呼生者数次，生不之觉。娇怅恨而..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 113,
+        "end": 114,
+        "context": "...数次，生不之觉。娇怅恨而回。又疑生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 121,
+        "end": 122,
+        "context": "...娇怅恨而回。又疑生之诞己也，直欲要..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 134,
+        "end": 135,
+        "context": "...，直欲要以盟誓。生剪缕发，书盟言于..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 146,
+        "end": 147,
+        "context": "...，书盟言于片纸付娇，娇亦剪发设盟以..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 148,
+        "end": 149,
+        "context": "...盟言于片纸付娇，娇亦剪发设盟以复于..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 157,
+        "end": 158,
+        "context": "...亦剪发设盟以复于生。虽是极意慕恋，..."
+      }
+    ],
+    "46": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 3,
+        "end": 4,
+        "context": "一日，生收家书，以从父晋..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 21,
+        "end": 22,
+        "context": "...粟补阆州武职。以生便弓马，取生归侍..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 27,
+        "end": 28,
+        "context": "...。以生便弓马，取生归侍行。娇顾恋之..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 32,
+        "end": 33,
+        "context": "...马，取生归侍行。娇顾恋之极，作诗送..."
+      }
+    ],
+    "47": [
+    ],
+    "49": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生得诗，和韵以复娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 8,
+        "end": 9,
+        "context": "生得诗，和韵以复娇。"
+      }
+    ],
+    "50": [
+    ],
+    "52": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生终以娇绿叶阴浓之..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 3,
+        "end": 4,
+        "context": "生终以娇绿叶阴浓之语为疑..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 23,
+        "end": 24,
+        "context": "...一词寓小梁州以示娇。"
+      }
+    ],
+    "53": [
+    ],
+    "56": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 0,
+        "end": 1,
+        "context": "娇知生之疑已，亦以..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 2,
+        "end": 3,
+        "context": "娇知生之疑已，亦以卜算..."
+      }
+    ],
+    "57": [
+    ],
+    "60": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 0,
+        "end": 1,
+        "context": "娇情不自已，复继以..."
+      }
+    ],
+    "63": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 3,
+        "end": 4,
+        "context": "自后，生从父以他故不果行..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 13,
+        "end": 14,
+        "context": "...父以他故不果行。生居家，行住坐卧，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 30,
+        "end": 31,
+        "context": "...饮食起居，无非为娇兴念，以致沉思成..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 46,
+        "end": 47,
+        "context": "...成病，因托求医至舅家，数日无便可乘..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 56,
+        "end": 57,
+        "context": "...，数日无便可乘与娇一语，至于饮食俱..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 67,
+        "end": 68,
+        "context": "...，至于饮食俱废。舅姐为之皇皇，医卜..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 81,
+        "end": 82,
+        "context": "...，医卜踵至，但云生功名失意，劳思所..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 96,
+        "end": 97,
+        "context": "...思所致，终不能知生之心。"
+      }
+    ],
+    "64": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 10,
+        "end": 11,
+        "context": "...，病小愈。一日，舅出报谒，生因强步..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 15,
+        "end": 16,
+        "context": "...一日，舅出报谒，生因强步至外庑。方..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 29,
+        "end": 30,
+        "context": "...庑。方伫立，俄而娇至生后。生骇然，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 31,
+        "end": 32,
+        "context": "...方伫立，俄而娇至生后。生骇然，娇曰..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 34,
+        "end": 35,
+        "context": "...，俄而娇至生后。生骇然，娇曰：“偶..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 38,
+        "end": 39,
+        "context": "...至生后。生骇然，娇曰：“偶左右皆他..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 61,
+        "end": 62,
+        "context": "...故来问兄之病。”生回顾无人，因前牵..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 70,
+        "end": 71,
+        "context": "...回顾无人，因前牵娇衣，欲与语。娇曰..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 77,
+        "end": 78,
+        "context": "...牵娇衣，欲与语。娇曰：“此广庭也，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 97,
+        "end": 98,
+        "context": "...视，宜即兄室。”生与之俱，及门，忽..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 113,
+        "end": 114,
+        "context": "...忽双燕争泥坠前，娇因舍生趋视，俄舅..."
+      },
+      {
+        "entity_id": "jhj-06",
+        "name": "舍",
+        "start": 115,
+        "end": 116,
+        "context": "...燕争泥坠前，娇因舍生趋视，俄舅之侍..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 116,
+        "end": 117,
+        "context": "...争泥坠前，娇因舍生趋视，俄舅之侍女..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 121,
+        "end": 122,
+        "context": "...娇因舍生趋视，俄舅之侍女湘娥突至娇..."
+      },
+      {
+        "entity_id": "jhj-09",
+        "name": "湘娥",
+        "start": 125,
+        "end": 127
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 129,
+        "end": 130,
+        "context": "...舅之侍女湘娥突至娇前，娇大骇，生乃..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 132,
+        "end": 133,
+        "context": "...女湘娥突至娇前，娇大骇，生乃引去。..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 136,
+        "end": 137,
+        "context": "...至娇前，娇大骇，生乃引去。至暮，复..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 149,
+        "end": 150,
+        "context": "...至暮，复会中堂。娇谓生曰：“非燕坠..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 151,
+        "end": 152,
+        "context": "...，复会中堂。娇谓生曰：“非燕坠，则..."
+      },
+      {
+        "entity_id": "jhj-09",
+        "name": "湘娥",
+        "start": 160,
+        "end": 162
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 175,
+        "end": 176,
+        "context": "...矣，岂非天乎？”生然其言，而悒怏之..."
+      }
+    ],
+    "68": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 4,
+        "end": 5,
+        "context": "一日晚，娇寻便至生室，谓生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 8,
+        "end": 9,
+        "context": "一日晚，娇寻便至生室，谓生曰：“向..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 12,
+        "end": 13,
+        "context": "...娇寻便至生室，谓生曰：“向日熙春堂..."
+      },
+      {
+        "entity_id": "jhj-08",
+        "name": "小慧",
+        "start": 72,
+        "end": 74
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 93,
+        "end": 94,
+        "context": "...，妾开窗以待。”生曰：“固善也，不..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 107,
+        "end": 108,
+        "context": "...也，不亦危乎？”娇变色曰：“事至若..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 123,
+        "end": 124,
+        "context": "...若此，君何畏？人生如白驹过隙，复有..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 151,
+        "end": 152,
+        "context": "...，当以死继之。”生曰：若然，余何恨..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 168,
+        "end": 169,
+        "context": "...乎？”是夜将半，生乃踰外窗，绕堂后..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 193,
+        "end": 194,
+        "context": "...侧，久求门不得。生颇恐。久之，寻路..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 218,
+        "end": 219,
+        "context": "...夜深，寂无人声。生大恐，因疾趋入，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 228,
+        "end": 229,
+        "context": "...恐，因疾趋入，见娇方开窗倚几而坐，..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 238,
+        "end": 239,
+        "context": "...开窗倚几而坐，衣红绡衣，下白丝裳，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 260,
+        "end": 261,
+        "context": "...若重有忧者，不知生之已至也。生因抉..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 266,
+        "end": 267,
+        "context": "...不知生之已至也。生因抉窗而入，娇忽..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 273,
+        "end": 274,
+        "context": "...。生因抉窗而入，娇忽见生，且惊且喜..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 276,
+        "end": 277,
+        "context": "...抉窗而入，娇忽见生，且惊且喜曰：“..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 296,
+        "end": 297,
+        "context": "...告？骇我甚矣。”生乃与娇并坐窗下。..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 299,
+        "end": 300,
+        "context": "...我甚矣。”生乃与娇并坐窗下。时正夜..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 315,
+        "end": 316,
+        "context": "...夜分，月色如昼，生视娇体态艳媚，肌..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 317,
+        "end": 318,
+        "context": "...，月色如昼，生视娇体态艳媚，肌莹无..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 343,
+        "end": 344,
+        "context": "...娥之下临人间也。娇谓生曰：“夜漏过..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 345,
+        "end": 346,
+        "context": "...下临人间也。娇谓生曰：“夜漏过半，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 368,
+        "end": 369,
+        "context": "...就枕矣。”欣然与生相携素手，共入罗..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 387,
+        "end": 388,
+        "context": "...中，解衣并枕间，娇曰：“妾年幼，殊..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 412,
+        "end": 413,
+        "context": "...上，望兄见怜。”生曰：“不待多言。..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 427,
+        "end": 428,
+        "context": "...言。”两情既合，娇乃娇啼嫰语，体若..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 429,
+        "end": 430,
+        "context": "...”两情既合，娇乃娇啼嫰语，体若不胜..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 467,
+        "end": 469
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 487,
+        "end": 488,
+        "context": "...会之际，不觉血渍生衣袖，娇乃剪其袖..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 491,
+        "end": 492,
+        "context": "...不觉血渍生衣袖，娇乃剪其袖而收之，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 511,
+        "end": 512,
+        "context": "...留此为他日之验。生笑而从之。有顷，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 530,
+        "end": 531,
+        "context": "...催晓，虬漏将阑。娇令生归室，因视生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 532,
+        "end": 533,
+        "context": "...，虬漏将阑。娇令生归室，因视生曰：..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 538,
+        "end": 539,
+        "context": "...娇令生归室，因视生曰：“此后日间相..."
+      }
+    ],
+    "69": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 9,
+        "end": 10,
+        "context": "...口占菩萨蛮词以赠生："
+      }
+    ],
+    "72": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生亦口占答之："
+      }
+    ],
+    "75": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 0,
+        "end": 1,
+        "context": "娇得生所和之词，谢..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 2,
+        "end": 3,
+        "context": "娇得生所和之词，谢曰：..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 48,
+        "end": 49,
+        "context": "...君，亦无憾矣。”生辞，愧喜交集。自..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 59,
+        "end": 60,
+        "context": "...愧喜交集。自后，生夜必潜至娇室，凡..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 64,
+        "end": 65,
+        "context": "...自后，生夜必潜至娇室，凡月余，无有..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 88,
+        "end": 89,
+        "context": "...所迷，俱无避忌，舅之侍女曰飞红、曰..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 93,
+        "end": 95
+      },
+      {
+        "entity_id": "jhj-09",
+        "name": "湘娥",
+        "start": 97,
+        "end": 99
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 110,
+        "end": 111,
+        "context": "...所觉。所不知者，娇之父母而已。娇亦..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 117,
+        "end": 118,
+        "context": "...，娇之父母而已。娇亦厚礼红等，欲使..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 121,
+        "end": 122,
+        "context": "...母而已。娇亦厚礼红等，欲使缄口，第..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 130,
+        "end": 132
+      }
+    ],
+    "76": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 2,
+        "end": 3,
+        "context": "俄而生以父书促归。既归..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 21,
+        "end": 22,
+        "context": "...寝食俱废，思欲娶娇为妇，乃作书达娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 29,
+        "end": 30,
+        "context": "...娇为妇，乃作书达娇曰：“前日佳遇，..."
+      },
+      {
+        "entity_id": "jhj-15",
+        "name": "大人",
+        "start": 141,
+        "end": 143
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 164,
+        "end": 165,
+        "context": "...晋再世之盟，未审舅妗雅意若何？倘不..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 165,
+        "end": 166,
+        "context": "...再世之盟，未审舅妗雅意若何？倘不弃..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 179,
+        "end": 180,
+        "context": "...倘不弃庸陋，则张生之于莺莺，乌足道..."
+      }
+    ],
+    "77": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生写书毕，并录前所..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 36,
+        "end": 37,
+        "context": "...。媒得书，即往见舅妗，且以生父命告..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 37,
+        "end": 38,
+        "context": "...媒得书，即往见舅妗，且以生父命告之..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 41,
+        "end": 42,
+        "context": "...即往见舅妗，且以生父命告之，舅为之..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 47,
+        "end": 48,
+        "context": "...且以生父命告之，舅为之开宴。次日，..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 61,
+        "end": 62,
+        "context": "...次日，媒申前请。舅曰：“三哥才俊洒..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "三哥",
+        "start": 65,
+        "end": 67
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "三哥",
+        "start": 112,
+        "end": 114
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 174,
+        "end": 175,
+        "context": "...晩，再置酒款媒，舅命妗主席，娇时侍..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 176,
+        "end": 177,
+        "context": "...再置酒款媒，舅命妗主席，娇时侍立妗..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 180,
+        "end": 181,
+        "context": "...媒，舅命妗主席，娇时侍立妗侧，知亲..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 184,
+        "end": 185,
+        "context": "...妗主席，娇时侍立妗侧，知亲议之不谐..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 196,
+        "end": 197,
+        "context": "...亲议之不谐也，心生悒怏，但不敢形之..."
+      }
+    ],
+    "78": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 13,
+        "end": 14,
+        "context": "...右顾视无人，欲致生书于娇。适娇至媒..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 16,
+        "end": 17,
+        "context": "...无人，欲致生书于娇。适娇至媒前剔灯..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 19,
+        "end": 20,
+        "context": "...欲致生书于娇。适娇至媒前剔灯，媒因..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 30,
+        "end": 31,
+        "context": "...前剔灯，媒因私语娇曰：“子非厚卿之..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "厚卿",
+        "start": 36,
+        "end": 38
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "厚卿",
+        "start": 43,
+        "end": 45
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 57,
+        "end": 58,
+        "context": "...令我私致于子。”娇竦然，微言应曰：..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 88,
+        "end": 89,
+        "context": "...，遂于身畔取书授娇。娇收置袖间，未..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 90,
+        "end": 91,
+        "context": "...于身畔取书授娇。娇收置袖间，未敢展..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 101,
+        "end": 102,
+        "context": "...袖间，未敢展视。妗起，娇亦随妗入室..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 104,
+        "end": 105,
+        "context": "...未敢展视。妗起，娇亦随妗入室。"
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 107,
+        "end": 108,
+        "context": "...视。妗起，娇亦随妗入室。"
+      }
+    ],
+    "79": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 7,
+        "end": 8,
+        "context": "次早，媒再请于舅，且以言迫之。舅..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 15,
+        "end": 16,
+        "context": "...舅，且以言迫之。舅怒曰：“此无不可..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 61,
+        "end": 62,
+        "context": "...其不就，因告归。舅又命妗酌酒与媒为..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 64,
+        "end": 65,
+        "context": "...，因告归。舅又命妗酌酒与媒为别，娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 72,
+        "end": 73,
+        "context": "...妗酌酒与媒为别，娇因侍立，私与媒曰..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "三兄",
+        "start": 94,
+        "end": 96
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 135,
+        "end": 136,
+        "context": "...令媒持归，以复于生。"
+      }
+    ],
+    "80": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 5,
+        "end": 6,
+        "context": "媒既归，道舅不允之由，遂以娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 13,
+        "end": 14,
+        "context": "...舅不允之由，遂以娇书与生。生展视之..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 16,
+        "end": 17,
+        "context": "...之由，遂以娇书与生。生展视之，乃新..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 18,
+        "end": 19,
+        "context": "...，遂以娇书与生。生展视之，乃新词满..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 32,
+        "end": 33,
+        "context": "...新词满庭芳一阕，娇所制也："
+      }
+    ],
+    "87": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生览诵数遍，殊不胜..."
+      }
+    ],
+    "88": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 2,
+        "end": 3,
+        "context": "初，生与成都府角妓丁怜..."
+      },
+      {
+        "entity_id": "jhj-12",
+        "name": "丁怜怜",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "entity_id": "jhj-17",
+        "name": "帅府",
+        "start": 26,
+        "end": 28
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 31,
+        "end": 32,
+        "context": "...，常得帅府顾盼。生方妙年秀丽，怜怜..."
+      },
+      {
+        "entity_id": "jhj-12",
+        "name": "怜怜",
+        "start": 38,
+        "end": 40
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 45,
+        "end": 46,
+        "context": "...，怜怜尤见倾慕。生自秋还乡里，怜怜..."
+      },
+      {
+        "entity_id": "jhj-12",
+        "name": "怜怜",
+        "start": 52,
+        "end": 54
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 58,
+        "end": 59,
+        "context": "...里，怜怜屡遣人招生，生托故不往。至..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 60,
+        "end": 61,
+        "context": "...怜怜屡遣人招生，生托故不往。至是，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 69,
+        "end": 70,
+        "context": "...托故不往。至是，生之友人陈仲游，亦..."
+      },
+      {
+        "entity_id": "jhj-13",
+        "name": "陈仲游",
+        "start": 73,
+        "end": 76
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 84,
+        "end": 85,
+        "context": "...，亦豪家子也，见生每置恨于临风对月..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 98,
+        "end": 99,
+        "context": "...风对月之间，因拉生至成都舒怀，遂同..."
+      },
+      {
+        "entity_id": "jhj-12",
+        "name": "怜怜",
+        "start": 108,
+        "end": 110
+      }
+    ],
+    "89": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生既入，怜不胜欣喜..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 16,
+        "end": 17,
+        "context": "...喜，杯酒话款曲，生但面壁，略不致意..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 33,
+        "end": 34,
+        "context": "...。怜怪之，委曲询生，终不言。怜意其..."
+      },
+      {
+        "entity_id": "jhj-13",
+        "name": "仲游",
+        "start": 44,
+        "end": 46
+      },
+      {
+        "entity_id": "jhj-13",
+        "name": "仲游",
+        "start": 61,
+        "end": 63
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 69,
+        "end": 70,
+        "context": "...仲游寝，而自荐于生。生不得已，因与..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 71,
+        "end": 72,
+        "context": "...寝，而自荐于生。生不得已，因与同席..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 86,
+        "end": 87,
+        "context": "...同席，枕边切切诘生所以不见答之故。..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 95,
+        "end": 96,
+        "context": "...所以不见答之故。生乃具道与娇娘相遇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 100,
+        "end": 102
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 112,
+        "end": 114
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 120,
+        "end": 121,
+        "context": "...娇娘谁家女也？”生曰：“新任眉州王..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "王通判",
+        "start": 128,
+        "end": 131
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 147,
+        "end": 148,
+        "context": "...：“其质若何？“生曰：“美丽清绝，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 184,
+        "end": 186
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "莹卿",
+        "start": 198,
+        "end": 200
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 204,
+        "end": 205,
+        "context": "...小字莹卿者乎？”生懆然曰：“尔何由..."
+      },
+      {
+        "entity_id": "jhj-17",
+        "name": "帅府",
+        "start": 223,
+        "end": 225
+      },
+      {
+        "entity_id": "jhj-14",
+        "name": "帅府幼子",
+        "start": 223,
+        "end": 227
+      },
+      {
+        "entity_id": "jhj-17",
+        "name": "帅府",
+        "start": 314,
+        "end": 316
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 333,
+        "end": 334,
+        "context": "...字，果然是否？”生曰：“子如亲见其..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 404,
+        "end": 405,
+        "context": "...愿求旧鞋丐我。”生诺之。"
+      }
+    ],
+    "90": [
+      {
+        "entity_id": "jhj-13",
+        "name": "陈仲游",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 15,
+        "end": 16,
+        "context": "...游同归。抵家后，生因追念怜怜天上人..."
+      },
+      {
+        "entity_id": "jhj-12",
+        "name": "怜怜",
+        "start": 19,
+        "end": 21
+      }
+    ],
+    "93": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生因怅恨再期杳杳，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 29,
+        "end": 30,
+        "context": "...惊异，因令人询问生得病之由。生乃托..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 35,
+        "end": 36,
+        "context": "...询问生得病之由。生乃托以梦寐绝怪，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 72,
+        "end": 73,
+        "context": "...父乃命良巫祈祝，生密使人厚赂巫者，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 109,
+        "end": 110,
+        "context": "...向安。如其不然，生死未判。父母闻巫..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 132,
+        "end": 133,
+        "context": "...为诚然。于是议令生往舅家以避此难，..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 134,
+        "end": 135,
+        "context": "...然。于是议令生往舅家以避此难，择日..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 156,
+        "end": 157,
+        "context": "...之二日，令人取覆舅家，舅妗许之。娇..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 159,
+        "end": 160,
+        "context": "...，令人取覆舅家，舅妗许之。娇时在父..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 160,
+        "end": 161,
+        "context": "...令人取覆舅家，舅妗许之。娇时在父母..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 164,
+        "end": 165,
+        "context": "...舅家，舅妗许之。娇时在父母旁，闻生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 172,
+        "end": 173,
+        "context": "...娇时在父母旁，闻生有来期，喜慰特甚..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 186,
+        "end": 187,
+        "context": "...慰特甚。人回报，生亦欣快，随觉病差..."
+      }
+    ],
+    "94": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 3,
+        "end": 4,
+        "context": "及期，生戒行，病亦向安。..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 34,
+        "end": 35,
+        "context": "...锦绣，夺目争妍。生至舅居，及门，遇..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 36,
+        "end": 37,
+        "context": "...，夺目争妍。生至舅居，及门，遇娇于..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 43,
+        "end": 44,
+        "context": "...至舅居，及门，遇娇于秀溪亭，两情四..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 65,
+        "end": 66,
+        "context": "...止。暂扣寒暄毕，生欲入谒舅，娇止之..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 69,
+        "end": 70,
+        "context": "...寒暄毕，生欲入谒舅，娇止之曰：“今..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 71,
+        "end": 72,
+        "context": "...毕，生欲入谒舅，娇止之曰：“今日邻..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 115,
+        "end": 116,
+        "context": "...而入可也。”乃与娇并坐亭上。娇因谓..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 121,
+        "end": 122,
+        "context": "...乃与娇并坐亭上。娇因谓生曰：“君养..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 124,
+        "end": 125,
+        "context": "...并坐亭上。娇因谓生曰：“君养摄不如..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 149,
+        "end": 150,
+        "context": "...来此，何干也？”生疑其言，乃曰：“..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 275,
+        "end": 276,
+        "context": "...，予失计甚矣。”娇愧谢曰：“君心果..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 309,
+        "end": 310,
+        "context": "...移时，同步入室。生至其旧馆，窗几依..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 337,
+        "end": 338,
+        "context": "...右盼，濡染如新。生怅然自失，复作鹧..."
+      }
+    ],
+    "98": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 3,
+        "end": 4,
+        "context": "至晚，舅妗归，生拜谒甚恭..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 4,
+        "end": 5,
+        "context": "至晚，舅妗归，生拜谒甚恭。..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 7,
+        "end": 8,
+        "context": "至晚，舅妗归，生拜谒甚恭。舅问生..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 13,
+        "end": 14,
+        "context": "...归，生拜谒甚恭。舅问生曰：“闻三哥..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 15,
+        "end": 16,
+        "context": "...生拜谒甚恭。舅问生曰：“闻三哥有微..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "三哥",
+        "start": 20,
+        "end": 22
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 34,
+        "end": 35,
+        "context": "...想二竖子遁矣。”生谢曰：“惟舅舅怜..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 40,
+        "end": 41,
+        "context": "...。”生谢曰：“惟舅舅怜其微恙，庶得..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 41,
+        "end": 42,
+        "context": "...”生谢曰：“惟舅舅怜其微恙，庶得逃..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 63,
+        "end": 64,
+        "context": "...赐，没齿不忘。”舅妗劳勉之。生就室..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 64,
+        "end": 65,
+        "context": "...，没齿不忘。”舅妗劳勉之。生就室。..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 69,
+        "end": 70,
+        "context": "...。”舅妗劳勉之。生就室。自后与娇情..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 76,
+        "end": 77,
+        "context": "...。生就室。自后与娇情意周洽，逾于平..."
+      }
+    ],
+    "99": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 9,
+        "end": 10,
+        "context": "...数月，情意益厚。生因忆丁怜怜之言，..."
+      },
+      {
+        "entity_id": "jhj-12",
+        "name": "丁怜怜",
+        "start": 12,
+        "end": 15
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 22,
+        "end": 23,
+        "context": "...怜之言，求旧鞋于娇。娇力询生曰：“..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 24,
+        "end": 25,
+        "context": "...言，求旧鞋于娇。娇力询生曰：“安用..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 27,
+        "end": 28,
+        "context": "...旧鞋于娇。娇力询生曰：“安用敝履为..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 39,
+        "end": 40,
+        "context": "...安用敝履为哉？”生不以实告，娇不许..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 45,
+        "end": 46,
+        "context": "...？”生不以实告，娇不许。舅之侍女飞..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 49,
+        "end": 50,
+        "context": "...以实告，娇不许。舅之侍女飞红者，颜..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 53,
+        "end": 55
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 65,
+        "end": 66,
+        "context": "...颜色虽美，而远出娇下，惟双弯与娇无..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 72,
+        "end": 73,
+        "context": "...出娇下，惟双弯与娇无大小之别，常互..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 92,
+        "end": 93,
+        "context": "...。其写染诗词，与娇相埒，娇不在侧，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 96,
+        "end": 97,
+        "context": "...诗词，与娇相埒，娇不在侧，亦佳丽也..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 107,
+        "end": 108,
+        "context": "...侧，亦佳丽也。以妗性妬，未尝获宠于..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 116,
+        "end": 117,
+        "context": "...性妬，未尝获宠于舅。常时出入左右，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 125,
+        "end": 126,
+        "context": "...。常时出入左右，生间与之语，娇则清..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 131,
+        "end": 132,
+        "context": "...右，生间与之语，娇则清丽瘦怯，持重..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 154,
+        "end": 155,
+        "context": "...辄移目。每相遇，生不问，娇则不答，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 158,
+        "end": 159,
+        "context": "...每相遇，生不问，娇则不答，戏狎一笑..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 177,
+        "end": 178,
+        "context": "...使人魂魄俱飞扬。红尤喜谑浪，善应对..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 191,
+        "end": 192,
+        "context": "...善应对，快谈论，生虽不与语，亦必求..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 203,
+        "end": 204,
+        "context": "...语，亦必求事以与生言。娇每见之，则..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 206,
+        "end": 207,
+        "context": "...必求事以与生言。娇每见之，则有不足..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 219,
+        "end": 220,
+        "context": "...则有不足之意。及生再至，红亦与之亲..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 223,
+        "end": 224,
+        "context": "...之意。及生再至，红亦与之亲狎，娇疑..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 230,
+        "end": 231,
+        "context": "...，红亦与之亲狎，娇疑焉。"
+      }
+    ],
+    "100": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生久求娇鞋不获，一..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 3,
+        "end": 4,
+        "context": "生久求娇鞋不获，一日，娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 11,
+        "end": 12,
+        "context": "...娇鞋不获，一日，娇昼寝，生偶至其侧..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 15,
+        "end": 16,
+        "context": "...，一日，娇昼寝，生偶至其侧，因窃鞋..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 42,
+        "end": 44
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 46,
+        "end": 47,
+        "context": "...曾收拾。飞红适尾生后，见生遗鞋，红..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 50,
+        "end": 51,
+        "context": "...飞红适尾生后，见生遗鞋，红乃疑娇所..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 54,
+        "end": 55,
+        "context": "...生后，见生遗鞋，红乃疑娇所与者，因..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 57,
+        "end": 58,
+        "context": "...见生遗鞋，红乃疑娇所与者，因收之。..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 66,
+        "end": 67,
+        "context": "...所与者，因收之。生罔知所以，及归室..."
+      }
+    ],
+    "104": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 3,
+        "end": 4,
+        "context": "及暮，娇问生索鞋。生曰：..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 5,
+        "end": 6,
+        "context": "及暮，娇问生索鞋。生曰：“此..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 9,
+        "end": 10,
+        "context": "...暮，娇问生索鞋。生曰：“此诚我盗去..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 38,
+        "end": 39,
+        "context": "...，何苦索我邪？”娇乃止。盖飞红拾归..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 43,
+        "end": 45
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 49,
+        "end": 50,
+        "context": "...。盖飞红拾归以付娇也。然娇以此愈疑..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 53,
+        "end": 54,
+        "context": "...拾归以付娇也。然娇以此愈疑生私通于..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 58,
+        "end": 59,
+        "context": "...也。然娇以此愈疑生私通于红矣。"
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 62,
+        "end": 63,
+        "context": "...以此愈疑生私通于红矣。"
+      }
+    ],
+    "105": [
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 4,
+        "end": 6
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 7,
+        "end": 8,
+        "context": "一日，见飞红与生戏于窗外捉蝴蝶，..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 20,
+        "end": 21,
+        "context": "...捉蝴蝶，因大怒诟红。红颇憾之，欲以..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 22,
+        "end": 23,
+        "context": "...蝶，因大怒诟红。红颇憾之，欲以拾鞋..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 33,
+        "end": 34,
+        "context": "...之，欲以拾鞋事闻妗，未有间也。后遇..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 48,
+        "end": 49,
+        "context": "...后遇望日，众出贺舅妗，娇在焉。飞红..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 49,
+        "end": 50,
+        "context": "...遇望日，众出贺舅妗，娇在焉。飞红因..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 51,
+        "end": 52,
+        "context": "...日，众出贺舅妗，娇在焉。飞红因语娇..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 55,
+        "end": 57
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 59,
+        "end": 60,
+        "context": "...娇在焉。飞红因语娇所履之鞋，扬言谓..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 68,
+        "end": 69,
+        "context": "...所履之鞋，扬言谓生曰：“此即子前日..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 84,
+        "end": 85,
+        "context": "...日所遗之鞋也。”娇变色，亟以他事语..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 93,
+        "end": 94,
+        "context": "...变色，亟以他事语舅妗，会舅妗应接他..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 94,
+        "end": 95,
+        "context": "...色，亟以他事语舅妗，会舅妗应接他语..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 97,
+        "end": 98,
+        "context": "...以他事语舅妗，会舅妗应接他语不闻，..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 98,
+        "end": 99,
+        "context": "...他事语舅妗，会舅妗应接他语不闻，娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 106,
+        "end": 107,
+        "context": "...妗应接他语不闻，娇因大疑生使红发其..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 110,
+        "end": 111,
+        "context": "...语不闻，娇因大疑生使红发其私，乃大..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 112,
+        "end": 113,
+        "context": "...闻，娇因大疑生使红发其私，乃大怨望..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 136,
+        "end": 137,
+        "context": "...遇，不复求便以见生。女工诸事，略不..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 161,
+        "end": 162,
+        "context": "...行住坐卧皆是也。生亦无以自明。"
+      }
+    ],
+    "106": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 3,
+        "end": 4,
+        "context": "一日，生不意中谩于后园纵..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 24,
+        "end": 25,
+        "context": "...花下见鸾牋一幅。生取而视之，乃青玉..."
+      }
+    ],
+    "109": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生披味良久，意谓娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 8,
+        "end": 9,
+        "context": "生披味良久，意谓娇词，而疑其字画颇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 19,
+        "end": 20,
+        "context": "...而疑其字画颇不类娇所书，因携归，置..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 38,
+        "end": 39,
+        "context": "...中书案之上，欲询娇而未果。"
+      }
+    ],
+    "110": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 21,
+        "end": 22,
+        "context": "...鹦鹉一只，甚驯。娇过其侧，戏以红豆..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 28,
+        "end": 29,
+        "context": "...。娇过其侧，戏以红豆掷之，鹦鹉忽言..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 40,
+        "end": 42
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 49,
+        "end": 50,
+        "context": "...娘子何打我也？”生闻之，亟出室招娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 57,
+        "end": 58,
+        "context": "...生闻之，亟出室招娇，娇不至，生再挽..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 59,
+        "end": 60,
+        "context": "...之，亟出室招娇，娇不至，生再挽之，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 63,
+        "end": 64,
+        "context": "...室招娇，娇不至，生再挽之，方来。娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 71,
+        "end": 72,
+        "context": "...生再挽之，方来。娇入生室，正疑思不..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 73,
+        "end": 74,
+        "context": "...挽之，方来。娇入生室，正疑思不言，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 98,
+        "end": 100
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 107,
+        "end": 108,
+        "context": "...生，不语。移时，生曰：“子何时所作..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 119,
+        "end": 120,
+        "context": "...子何时所作也？”娇不答。生又曰：“..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 123,
+        "end": 124,
+        "context": "...作也？”娇不答。生又曰：“何故不言..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 134,
+        "end": 135,
+        "context": "...：“何故不言？”娇亦不应。生力究之..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 139,
+        "end": 140,
+        "context": "...言？”娇亦不应。生力究之。娇曰：“..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 144,
+        "end": 145,
+        "context": "...不应。生力究之。娇曰：“此飞红词也..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 149,
+        "end": 151
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 166,
+        "end": 167,
+        "context": "...之，何必诈妾？”生力辨，娇并无一言..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 170,
+        "end": 171,
+        "context": "...诈妾？”生力辨，娇并无一言，徘徊良..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 190,
+        "end": 191,
+        "context": "...吁，竟拂衣起去。生留之不可。"
+      }
+    ],
+    "111": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 7,
+        "end": 8,
+        "context": "自尔相会愈疏。娇终日熟寝，间一二..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 19,
+        "end": 20,
+        "context": "...寝，间一二日才与生一见，见亦不交一..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 34,
+        "end": 35,
+        "context": "...交一言。凡月余，生不能直其事。生一..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 41,
+        "end": 42,
+        "context": "...，生不能直其事。生一夕迳造娇室，左..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 46,
+        "end": 47,
+        "context": "...其事。生一夕迳造娇室，左右寂然，惟..."
+      }
+    ],
+    "114": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生察诗，知娇之为己..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 5,
+        "end": 6,
+        "context": "生察诗，知娇之为己，且疑心之..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 20,
+        "end": 21,
+        "context": "...心之深也，乘间语娇曰：“再会以来，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 64,
+        "end": 65,
+        "context": "...何今昔异志乎？”娇初不言，生再诘之..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 69,
+        "end": 70,
+        "context": "...乎？”娇初不言，生再诘之，娇潸然涕..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 74,
+        "end": 75,
+        "context": "...不言，生再诘之，娇潸然涕曰：“妾自..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 123,
+        "end": 124,
+        "context": "...，何必妾望矣？”生曰：“苟有二心，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 160,
+        "end": 161,
+        "context": "...“何疑之甚也？”娇曰：“君偶遗鞋，..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 169,
+        "end": 171
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 174,
+        "end": 176
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 215,
+        "end": 216,
+        "context": "...无以妾为念也。”生仰天太息曰：“有..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 267,
+        "end": 268,
+        "context": "...誓于神明之前。”娇乃回笑曰：“君果..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 280,
+        "end": 281,
+        "context": "...：“君果然否？”生曰：“何害？”娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 288,
+        "end": 289,
+        "context": "...生曰：“何害？”娇曰：“若然，后园..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 337,
+        "end": 338,
+        "context": "...誓，则甚幸也。”生曰：“如命。想明..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 359,
+        "end": 360,
+        "context": "...予心之无他也。”娇乃约以次早与生俱..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 366,
+        "end": 367,
+        "context": "...”娇乃约以次早与生俱游后园，临东池..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 421,
+        "end": 422,
+        "context": "...归，恩情有加焉。娇乃作一词与生。寓..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 427,
+        "end": 428,
+        "context": "...焉。娇乃作一词与生。寓再团圆。"
+      }
+    ],
+    "118": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生得词，亦口占一词..."
+      }
+    ],
+    "122": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 3,
+        "end": 4,
+        "context": "自后，娇与生情好深笃，饮..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 5,
+        "end": 6,
+        "context": "自后，娇与生情好深笃，饮食起..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 21,
+        "end": 22,
+        "context": "...起居，无不留意。生自此亦不复与飞红..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 28,
+        "end": 30
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 33,
+        "end": 34,
+        "context": "...不复与飞红一语。红察之，因大憾。"
+      }
+    ],
+    "123": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 3,
+        "end": 4,
+        "context": "一日，生因纵步至后园牡丹..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 17,
+        "end": 18,
+        "context": "...园牡丹丛畔，忽遇娇先已在彼，遽拥抱..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 33,
+        "end": 34,
+        "context": "...抱之，必欲求合。娇却之，言曰：“丑..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 95,
+        "end": 96,
+        "context": "...无容身之地矣！”生闻其言，兴已稍阑..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 107,
+        "end": 108,
+        "context": "...，兴已稍阑，遂与娇携手而过别圃。不..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 117,
+        "end": 119
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 126,
+        "end": 127,
+        "context": "...红亦自后潜至，见娇与生并行，因促步..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 128,
+        "end": 129,
+        "context": "...自后潜至，见娇与生并行，因促步返舎..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 139,
+        "end": 140,
+        "context": "...，因促步返舎，语妗曰：“天气晴暄可..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 166,
+        "end": 167,
+        "context": "...一观否？”其实欲妗一行，袭败娇之踪..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 172,
+        "end": 173,
+        "context": "...实欲妗一行，袭败娇之踪迹也。妗可其..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 178,
+        "end": 179,
+        "context": "...袭败娇之踪迹也。妗可其请，遽命红侍..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 185,
+        "end": 186,
+        "context": "...。妗可其请，遽命红侍行至园中，瞥见..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 194,
+        "end": 195,
+        "context": "...侍行至园中，瞥见生与娇并行于此畔亭..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 196,
+        "end": 197,
+        "context": "...至园中，瞥见生与娇并行于此畔亭，左..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 210,
+        "end": 211,
+        "context": "...亭，左右俱无人，妗因大疑，因呵娇。..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 217,
+        "end": 218,
+        "context": "...，妗因大疑，因呵娇。生乃狼狈反室，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 219,
+        "end": 220,
+        "context": "...因大疑，因呵娇。生乃狼狈反室，惆怅..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 233,
+        "end": 235
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 241,
+        "end": 242,
+        "context": "...飞红所卖，故致为妗所觉，无以自释，..."
+      }
+    ],
+    "127": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 4,
+        "end": 5,
+        "context": "越二日，生自知其迹不宁，乃..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 16,
+        "end": 17,
+        "context": "...迹不宁，乃告归。舅妗亦不留之。娇夜..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 17,
+        "end": 18,
+        "context": "...不宁，乃告归。舅妗亦不留之。娇夜出..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 23,
+        "end": 24,
+        "context": "...。舅妗亦不留之。娇夜出，潜与生别曰..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 29,
+        "end": 30,
+        "context": "...之。娇夜出，潜与生别曰：“天乎！得..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 94,
+        "end": 95,
+        "context": "...。”因泣下沾襟。生亦掩泣而别。娇又..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 101,
+        "end": 102,
+        "context": "...。生亦掩泣而别。娇又作一剪梅词授之..."
+      }
+    ],
+    "131": [
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 3,
+        "end": 4,
+        "context": "申生与娇别归，父母以生久..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 10,
+        "end": 11,
+        "context": "...与娇别归，父母以生久在外，妨废书史..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 33,
+        "end": 34,
+        "context": "...会又复在眼，遂令生于书斋，温习旧业..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 43,
+        "end": 44,
+        "context": "...书斋，温习旧业。生与其兄纶虽朝夕共..."
+      },
+      {
+        "entity_id": "jhj-07",
+        "name": "兄纶",
+        "start": 46,
+        "end": 48
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 56,
+        "end": 57,
+        "context": "...虽朝夕共学，而思娇之念无时不然。夜..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 94,
+        "end": 95,
+        "context": "...能御风缩地，一与娇会。"
+      }
+    ],
+    "132": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 6,
+        "end": 7,
+        "context": "至七月中旬，舅以眉州倅满，道经..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 15,
+        "end": 17
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 24,
+        "end": 25,
+        "context": "...生之门，因留宿于生家者累日。此时舅..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 32,
+        "end": 33,
+        "context": "...生家者累日。此时舅挈家以行，妗娇寓..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 38,
+        "end": 39,
+        "context": "...此时舅挈家以行，妗娇寓生家，相随不..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 39,
+        "end": 40,
+        "context": "...时舅挈家以行，妗娇寓生家，相随不离..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 41,
+        "end": 42,
+        "context": "...挈家以行，妗娇寓生家，相随不离跬步..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 52,
+        "end": 54
+      },
+      {
+        "entity_id": "jhj-09",
+        "name": "湘娥",
+        "start": 55,
+        "end": 57
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 65,
+        "end": 66,
+        "context": "...诸侍女杂然左右，生与娇欲一言不可得..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 67,
+        "end": 68,
+        "context": "...女杂然左右，生与娇欲一言不可得。"
+      }
+    ],
+    "133": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 4,
+        "end": 5,
+        "context": "居三日，舅命戒行，车马喧阗..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 21,
+        "end": 22,
+        "context": "...，送者络绎于道。妗与娇各登车，诸侍..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 23,
+        "end": 24,
+        "context": "...者络绎于道。妗与娇各登车，诸侍女相..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 36,
+        "end": 38
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 54,
+        "end": 55,
+        "context": "...便，曳帘挽车，与娇语旧。娇泪下如雨..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 58,
+        "end": 59,
+        "context": "...挽车，与娇语旧。娇泪下如雨，不能答..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 153,
+        "end": 154,
+        "context": "...，他人有之矣。”生曰：“明灵大王在..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 171,
+        "end": 172,
+        "context": "...，吾誓不为也。”娇曰：“若然，妾荷..."
+      }
+    ],
+    "134": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 6,
+        "end": 7,
+        "context": "乃占诗一首赠生："
+      }
+    ],
+    "136": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 0,
+        "end": 1,
+        "context": "娇于袖中又出香珮一..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 31,
+        "end": 32,
+        "context": "...，约为同心结,赠生曰：“睹物思人可..."
+      }
+    ],
+    "137": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生别舅妗辞回，恓然..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 2,
+        "end": 3,
+        "context": "生别舅妗辞回，恓然归于..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 3,
+        "end": 4,
+        "context": "生别舅妗辞回，恓然归于书..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 43,
+        "end": 44,
+        "context": "...为词章，无不寄与娇红之语，他不暇及..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 44,
+        "end": 45,
+        "context": "...词章，无不寄与娇红之语，他不暇及。..."
+      },
+      {
+        "entity_id": "jhj-07",
+        "name": "兄纶",
+        "start": 61,
+        "end": 63
+      }
+    ],
+    "141": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 5,
+        "end": 6,
+        "context": "兄见之，抚生背肩曰：“厚卿，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "厚卿",
+        "start": 11,
+        "end": 13
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 71,
+        "end": 72,
+        "context": "...鏖战文场可也。”生但无言，盖生词微..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 77,
+        "end": 78,
+        "context": "...。”生但无言，盖生词微寓于娇相会之..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 82,
+        "end": 83,
+        "context": "...言，盖生词微寓于娇相会之始末，至乱..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 91,
+        "end": 92,
+        "context": "...相会之始末，至乱红飞尽之句，则直指..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 100,
+        "end": 102
+      }
+    ],
+    "142": [
+      {
+        "entity_id": "jhj-07",
+        "name": "兄纶",
+        "start": 18,
+        "end": 20
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 47,
+        "end": 48,
+        "context": "...近，何不少俟？”生曰：“兄学业高远..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 102,
+        "end": 103,
+        "context": "...。”兄再四挽留，生不得已从之。"
+      }
+    ],
+    "143": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 9,
+        "end": 10,
+        "context": "...数日，秋闱拆号，生与纶俱在高选，兄..."
+      },
+      {
+        "entity_id": "jhj-07",
+        "name": "兄纶",
+        "start": 30,
+        "end": 32
+      },
+      {
+        "entity_id": "jhj-07",
+        "name": "兄纶",
+        "start": 36,
+        "end": 38
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 47,
+        "end": 48,
+        "context": "...绵州绵山县主簿，生以弓箭升，且授洋..."
+      }
+    ],
+    "144": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 11,
+        "end": 12,
+        "context": "...登科记于眉州者，舅因阅之，见生兄弟..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 17,
+        "end": 18,
+        "context": "...者，舅因阅之，见生兄弟皆及第，因大..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 30,
+        "end": 31,
+        "context": "...第，因大喜，归谓妗曰：“二哥、三哥..."
+      },
+      {
+        "entity_id": "jhj-07",
+        "name": "二哥",
+        "start": 34,
+        "end": 36
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "三哥",
+        "start": 37,
+        "end": 39
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 105,
+        "end": 106,
+        "context": "...老夫欣喜之心否？生得书，与兄谋曰：..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 115,
+        "end": 116,
+        "context": "...书，与兄谋曰：“舅有命召，兄宜一行..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 145,
+        "end": 146,
+        "context": "...游？委以家事。然舅妗所命，亦不可遗..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 146,
+        "end": 147,
+        "context": "...？委以家事。然舅妗所命，亦不可遗。..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 168,
+        "end": 169,
+        "context": "...弟固当往。”于是生欣然领命，即日治..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 180,
+        "end": 181,
+        "context": "...命，即日治行，诣舅任所。"
+      }
+    ],
+    "145": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 3,
+        "end": 4,
+        "context": "既至，舅见之，且贺且谢。..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 14,
+        "end": 15,
+        "context": "...，且贺且谢。须臾妗娇毕见，且曰：“..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 15,
+        "end": 16,
+        "context": "...且贺且谢。须臾妗娇毕见，且曰：“别..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 42,
+        "end": 43,
+        "context": "...科，与有荣华。”生谦谢再三。又问：..."
+      },
+      {
+        "entity_id": "jhj-07",
+        "name": "二哥",
+        "start": 52,
+        "end": 54
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 60,
+        "end": 61,
+        "context": "...二哥何以不来？”生答兄弟不可俱出之..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 71,
+        "end": 72,
+        "context": "...弟不可俱出之意。舅妗等问劳尽礼，妗..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 72,
+        "end": 73,
+        "context": "...不可俱出之意。舅妗等问劳尽礼，妗终..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 79,
+        "end": 80,
+        "context": "...舅妗等问劳尽礼，妗终以生前疑似之故..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 82,
+        "end": 83,
+        "context": "...问劳尽礼，妗终以生前疑似之故，馆生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 90,
+        "end": 91,
+        "context": "...生前疑似之故，馆生于厅事之东边，去..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 103,
+        "end": 104,
+        "context": "...东边，去堂甚远。生亦远嫌，寻常非呼..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 127,
+        "end": 128,
+        "context": "...一至堂庑，未尝与娇款狎，或与娇偶然..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 133,
+        "end": 134,
+        "context": "...尝与娇款狎，或与娇偶然相遇，左右森..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 156,
+        "end": 157,
+        "context": "...视，不能出一言。生殊无聊，住十余日..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 179,
+        "end": 180,
+        "context": "...终念远来，未曾与娇一语，闷闷不乐。..."
+      }
+    ],
+    "148": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 3,
+        "end": 4,
+        "context": "一日，生晨起入谒妗，妗未..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 8,
+        "end": 9,
+        "context": "一日，生晨起入谒妗，妗未起，生因忽..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 10,
+        "end": 11,
+        "context": "...，生晨起入谒妗，妗未起，生因忽遇娇..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 14,
+        "end": 15,
+        "context": "...入谒妗，妗未起，生因忽遇娇于堂侧。..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 18,
+        "end": 19,
+        "context": "...妗未起，生因忽遇娇于堂侧。时且早，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 33,
+        "end": 34,
+        "context": "...早，左右俱未起，娇亟出步，前语生曰..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 40,
+        "end": 41,
+        "context": "...，娇亟出步，前语生曰：“妾别兄久矣..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 109,
+        "end": 111
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 120,
+        "end": 121,
+        "context": "...隙，君所知也。今妗以年尊多病，不暇..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 133,
+        "end": 135
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 218,
+        "end": 219,
+        "context": "...能与兄一语也？”生曰：“我见事变如..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 290,
+        "end": 291,
+        "context": "...也？予将归矣。”娇曰：“妾以今日之..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 303,
+        "end": 305
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 361,
+        "end": 362,
+        "context": "...袖中黄金二十两与生曰：“恐兄到此，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 400,
+        "end": 401,
+        "context": "...当与兄修治也。”生乃曰：“若果有可..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 430,
+        "end": 431,
+        "context": "...”顷之，人渐众，生遂出，愈无聊赖，..."
+      }
+    ],
+    "149": [
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 48,
+        "end": 49
+      }
+    ],
+    "154": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生在舅家，自秋及冬..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 2,
+        "end": 3,
+        "context": "生在舅家，自秋及冬，岁..."
+      },
+      {
+        "entity_id": "jhj-16",
+        "name": "妖",
+        "start": 101,
+        "end": 102,
+        "context": "...诚常在亭中，每为妖祟，以迷少年。生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 109,
+        "end": 110,
+        "context": "...妖祟，以迷少年。生不知其许。"
+      }
+    ],
+    "155": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 23,
+        "end": 24,
+        "context": "...忽闻窗外步履声，生意其兵吏夜起，不..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 44,
+        "end": 45,
+        "context": "...顷之，叩窗甚急，生出视，则见娇娘独..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 50,
+        "end": 52
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 71,
+        "end": 72,
+        "context": "...惧？候君久矣。”生不知妖，欣然与之..."
+      },
+      {
+        "entity_id": "jhj-16",
+        "name": "妖",
+        "start": 74,
+        "end": 75,
+        "context": "...君久矣。”生不知妖，欣然与之入室，..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 98,
+        "end": 99,
+        "context": "...此来？”答曰：“舅妗熟寝，无有知者..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 99,
+        "end": 100,
+        "context": "...来？”答曰：“舅妗熟寝，无有知者，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 120,
+        "end": 121,
+        "context": "...。”将旦告去，嘱生曰：“此后妾必夜..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 207,
+        "end": 208,
+        "context": "...，庶可释疑也。”生曰：“子若夜必一..."
+      },
+      {
+        "entity_id": "jhj-16",
+        "name": "妖",
+        "start": 233,
+        "end": 234,
+        "context": "...”言讫遂去。自后妖夜必至，凡月余，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 247,
+        "end": 248,
+        "context": "...月余，人莫知之。生常经数日方一入中..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 270,
+        "end": 271,
+        "context": "...，以他事对，或遇娇，则远望引避。常..."
+      }
+    ],
+    "159": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 0,
+        "end": 1,
+        "context": "娇自生再至，益屈己..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 2,
+        "end": 3,
+        "context": "娇自生再至，益屈己以事..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 11,
+        "end": 13
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 23,
+        "end": 24,
+        "context": "...日玩好珍奇之物，红一开口，则举而赠..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 45,
+        "end": 46,
+        "context": "...罗，金银珠翠，惟红所欲，人皆呼之为..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红娘子",
+        "start": 54,
+        "end": 57
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 58,
+        "end": 59,
+        "context": "...皆呼之为红娘子。红见娇之待己厚也，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 60,
+        "end": 61,
+        "context": "...之为红娘子。红见娇之待己厚也，渐释..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 73,
+        "end": 74,
+        "context": "...也，渐释旧憾，与娇稔密，娇结之愈至..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 77,
+        "end": 78,
+        "context": "...旧憾，与娇稔密，娇结之愈至。时小慧..."
+      },
+      {
+        "entity_id": "jhj-08",
+        "name": "小慧",
+        "start": 84,
+        "end": 86
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 91,
+        "end": 92,
+        "context": "...时小慧年已长，见娇屈意事于红，语娇..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 96,
+        "end": 97,
+        "context": "...长，见娇屈意事于红，语娇曰：“娘子..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 99,
+        "end": 100,
+        "context": "...娇屈意事于红，语娇曰：“娘子，通判..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 115,
+        "end": 117
+      },
+      {
+        "entity_id": "jhj-08",
+        "name": "小慧",
+        "start": 134,
+        "end": 136
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 145,
+        "end": 146,
+        "context": "...久所不能平者。”娇因叹曰：“我之遇..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 154,
+        "end": 156
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 162,
+        "end": 163,
+        "context": "...申生，尔所知也。红与我有隙，屡窘挠..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 174,
+        "end": 175,
+        "context": "...隙，屡窘挠我。今生远来已久，我不能..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 203,
+        "end": 204,
+        "context": "...耳。苟不屈己以结红之心，或者与生胥..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 210,
+        "end": 211,
+        "context": "...结红之心，或者与生胥会，能保其无语..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 232,
+        "end": 233,
+        "context": "...爱而屈事之者，为生设也。”因吟诗一..."
+      }
+    ],
+    "162": [
+      {
+        "entity_id": "jhj-08",
+        "name": "慧",
+        "start": 7,
+        "end": 8,
+        "context": "吟毕，因泣下。慧曰：“娘子芳年秀..."
+      },
+      {
+        "entity_id": "jhj-09",
+        "name": "湘娥",
+        "start": 36,
+        "end": 38
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "夫人",
+        "start": 56,
+        "end": 58
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "夫人",
+        "start": 59,
+        "end": 61
+      },
+      {
+        "entity_id": "jhj-06",
+        "name": "舍",
+        "start": 87,
+        "end": 88,
+        "context": "...前年罢官西归，驿舍床帐不备，重以绣..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 172,
+        "end": 174
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 184,
+        "end": 186
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 247,
+        "end": 249
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 253,
+        "end": 255
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 302,
+        "end": 303,
+        "context": "...何自苦执如此？”娇曰：“尔勿言，天..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 318,
+        "end": 320
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 324,
+        "end": 325,
+        "context": "...情如申生者乎？以生之才美，必不负我..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 336,
+        "end": 337,
+        "context": "...，必不负我，必得生而后已。”慧知娇..."
+      },
+      {
+        "entity_id": "jhj-08",
+        "name": "慧",
+        "start": 342,
+        "end": 343,
+        "context": "...必得生而后已。”慧知娇眷恋申生之心..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 344,
+        "end": 345,
+        "context": "...生而后已。”慧知娇眷恋申生之心如铁..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 347,
+        "end": 349
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 359,
+        "end": 361
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 362,
+        "end": 363,
+        "context": "...，乃亦谄事飞红。红后感娇之结己备至..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 365,
+        "end": 366,
+        "context": "...谄事飞红。红后感娇之结己备至，尽释..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 380,
+        "end": 381,
+        "context": "...尽释前憾，喟然谓娇曰：“娘子近日以..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 406,
+        "end": 407,
+        "context": "...有所思者，何不与红一言？红受娘子之..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 410,
+        "end": 411,
+        "context": "...，何不与红一言？红受娘子之恩厚矣，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 430,
+        "end": 431,
+        "context": "...力，当以死报。”娇但流涕不言红，乃..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 436,
+        "end": 437,
+        "context": "...。”娇但流涕不言红，乃叩之曰：“我..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 447,
+        "end": 449
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 460,
+        "end": 461,
+        "context": "...知也，他何言？”红曰：“此易事，妗..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 468,
+        "end": 469,
+        "context": "...红曰：“此易事，妗年尊，终日于小楼..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 501,
+        "end": 502,
+        "context": "...图，敢不唯命。”娇郑重谢之。自此，..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 510,
+        "end": 511,
+        "context": "...郑重谢之。自此，红常与娇为他求以见..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 513,
+        "end": 514,
+        "context": "...之。自此，红常与娇为他求以见生。然..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 519,
+        "end": 520,
+        "context": "...常与娇为他求以见生。然生每夜遇妖之..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 522,
+        "end": 523,
+        "context": "...为他求以见生。然生每夜遇妖之后，以..."
+      },
+      {
+        "entity_id": "jhj-16",
+        "name": "妖",
+        "start": 526,
+        "end": 527,
+        "context": "...见生。然生每夜遇妖之后，以为真娇之..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 533,
+        "end": 534,
+        "context": "...遇妖之后，以为真娇之来，累十余日不..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 556,
+        "end": 557,
+        "context": "...昏倦，终日思睡。娇眷恋之极，情不能..."
+      }
+    ],
+    "190": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 7,
+        "end": 8,
+        "context": "娇娘吟毕，付与红观，曰：“我别申..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 15,
+        "end": 17
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 49,
+        "end": 50,
+        "context": "...”言己忽仆于地，红扶之而起，良久方..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 60,
+        "end": 61,
+        "context": "...而起，良久方甦。红见娇失意，惧妗有..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 62,
+        "end": 63,
+        "context": "...，良久方甦。红见娇失意，惧妗有疑，..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 67,
+        "end": 68,
+        "context": "...。红见娇失意，惧妗有疑，乃诳妗曰：..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 73,
+        "end": 74,
+        "context": "...，惧妗有疑，乃诳妗曰：“娇娘子多苦..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 77,
+        "end": 79
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 86,
+        "end": 87,
+        "context": "...娘子多苦寒疾。”妗信之。故娇虽憔悴..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 91,
+        "end": 92,
+        "context": "...疾。”妗信之。故娇虽憔悴，不疑也。"
+      }
+    ],
+    "191": [
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 0,
+        "end": 1,
+        "context": "红一夕至娇所，娇方..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 4,
+        "end": 5,
+        "context": "红一夕至娇所，娇方掩泪独坐..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 7,
+        "end": 8,
+        "context": "红一夕至娇所，娇方掩泪独坐，殊不..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 19,
+        "end": 20,
+        "context": "...独坐，殊不胜情。红因曰：“娘子如此..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 30,
+        "end": 32
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 45,
+        "end": 47
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 116,
+        "end": 117,
+        "context": "...试一索之，便可知生之所为矣。”娇见..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 123,
+        "end": 124,
+        "context": "...知生之所为矣。”娇见生之相弃甚也，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 125,
+        "end": 126,
+        "context": "...之所为矣。”娇见生之相弃甚也，因红..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 133,
+        "end": 134,
+        "context": "...生之相弃甚也，因红语亦疑之。"
+      }
+    ],
+    "192": [
+      {
+        "entity_id": "jhj-08",
+        "name": "小慧",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 8,
+        "end": 9,
+        "context": "至晩，遂令小慧及红房下小侍女兰兰夜..."
+      },
+      {
+        "entity_id": "jhj-11",
+        "name": "兰兰",
+        "start": 14,
+        "end": 16
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 20,
+        "end": 21,
+        "context": "...侍女兰兰夜出，伺生起处。慧与兰兰同..."
+      },
+      {
+        "entity_id": "jhj-08",
+        "name": "慧",
+        "start": 24,
+        "end": 25,
+        "context": "...夜出，伺生起处。慧与兰兰同至生室前..."
+      },
+      {
+        "entity_id": "jhj-11",
+        "name": "兰兰",
+        "start": 26,
+        "end": 28
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 30,
+        "end": 31,
+        "context": "...处。慧与兰兰同至生室前，见窗内灯明..."
+      },
+      {
+        "entity_id": "jhj-08",
+        "name": "慧",
+        "start": 40,
+        "end": 41,
+        "context": "...前，见窗内灯明，慧因穴窗细视，见生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 48,
+        "end": 49,
+        "context": "...慧因穴窗细视，见生与一女子对坐，颜..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 61,
+        "end": 63
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 77,
+        "end": 78,
+        "context": "...叹骇。归室，则见娇与红并坐于室。慧..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 79,
+        "end": 80,
+        "context": "...。归室，则见娇与红并坐于室。慧曰：..."
+      },
+      {
+        "entity_id": "jhj-08",
+        "name": "慧",
+        "start": 85,
+        "end": 86,
+        "context": "...娇与红并坐于室。慧曰：“娘子适至生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 93,
+        "end": 94,
+        "context": "...慧曰：“娘子适至生室乎？”娇曰：“..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 98,
+        "end": 99,
+        "context": "...子适至生室乎？”娇曰：“我与飞红同..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 104,
+        "end": 106
+      },
+      {
+        "entity_id": "jhj-08",
+        "name": "慧",
+        "start": 127,
+        "end": 128,
+        "context": "...，尔安得妄言？”慧、兰同声曰：“适..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 137,
+        "end": 139
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 164,
+        "end": 165,
+        "context": "...则彼为何人也？”娇、红大骇。良久，..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 166,
+        "end": 167,
+        "context": "...为何人也？”娇、红大骇。良久，红曰..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 173,
+        "end": 174,
+        "context": "...、红大骇。良久，红曰：“旧闻此地多..."
+      },
+      {
+        "entity_id": "jhj-16",
+        "name": "鬼魅",
+        "start": 183,
+        "end": 185
+      },
+      {
+        "entity_id": "jhj-08",
+        "name": "慧",
+        "start": 206,
+        "end": 207,
+        "context": "...恝然也。”因欲与慧、兰等再出视之。..."
+      }
+    ],
+    "193": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 3,
+        "end": 4,
+        "context": "明晨，娇诈以妗命召生入室..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 6,
+        "end": 7,
+        "context": "明晨，娇诈以妗命召生入室，不过..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 9,
+        "end": 10,
+        "context": "...晨，娇诈以妗命召生入室，不过再四召..."
+      },
+      {
+        "entity_id": "jhj-08",
+        "name": "小慧",
+        "start": 22,
+        "end": 24
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 31,
+        "end": 32,
+        "context": "...慧前导至后室，见娇独坐，生彷徨欲去..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 35,
+        "end": 36,
+        "context": "...后室，见娇独坐，生彷徨欲去，娇即前..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 41,
+        "end": 42,
+        "context": "...坐，生彷徨欲去，娇即前挽生袖曰：“..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 45,
+        "end": 46,
+        "context": "...徨欲去，娇即前挽生袖曰：“君且勿去..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 62,
+        "end": 63,
+        "context": "...，将有事语君。”生不得已，乃坐。娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 70,
+        "end": 71,
+        "context": "...生不得已，乃坐。娇曰：“君近日何相..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 104,
+        "end": 105,
+        "context": "...昔所望于兄者？”生不答。娇又曰：“..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 108,
+        "end": 109,
+        "context": "...兄者？”生不答。娇又曰：“兄每夕所..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 123,
+        "end": 124,
+        "context": "...夕所遇者何人？”生曰：“无之。”娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 131,
+        "end": 132,
+        "context": "...生曰：“无之。”娇曰：“不必隐讳。..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 141,
+        "end": 142,
+        "context": "...：“不必隐讳。”生谓诈已，乃左右顾..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 169,
+        "end": 170,
+        "context": "...言，何窘我也？”娇曰：“妾有何事，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 184,
+        "end": 185,
+        "context": "...事，令君勿言？”生大骇，因曰：“左..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 199,
+        "end": 200,
+        "context": "...“左右有人乎？”娇曰：“无之。”娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 207,
+        "end": 208,
+        "context": "...娇曰：“无之。”娇又曰：“妾自别君..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 248,
+        "end": 249,
+        "context": "...何尝嘱君勿言？”生曰：“子何反覆也..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 278,
+        "end": 280
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 282,
+        "end": 283,
+        "context": "...勿言，惧飞红之辈生衅也。子今乃有是..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 297,
+        "end": 298,
+        "context": "...有是说，何故？”娇曰：“妾室未尝一..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 339,
+        "end": 341
+      },
+      {
+        "entity_id": "jhj-08",
+        "name": "小慧",
+        "start": 391,
+        "end": 393
+      },
+      {
+        "entity_id": "jhj-11",
+        "name": "兰兰",
+        "start": 394,
+        "end": 396
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 439,
+        "end": 440,
+        "context": "...耳。君不信，则召红证之。”乃潜使人..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 449,
+        "end": 450,
+        "context": "...之。”乃潜使人呼红。"
+      }
+    ],
+    "194": [
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 0,
+        "end": 1,
+        "context": "红至，谓生曰：“郎..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 4,
+        "end": 5,
+        "context": "红至，谓生曰：“郎君何弃娘..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 25,
+        "end": 26,
+        "context": "...因具道昨夕之事。生骇然，汗下浃背，..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 100,
+        "end": 101,
+        "context": "...，至暮犹在中堂。红乃以娇谋，止以生..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 103,
+        "end": 104,
+        "context": "...犹在中堂。红乃以娇谋，止以生为鬼所..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 108,
+        "end": 109,
+        "context": "...红乃以娇谋，止以生为鬼所惑告妗。妗..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 114,
+        "end": 115,
+        "context": "...止以生为鬼所惑告妗。妗疑之曰：“安..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 116,
+        "end": 117,
+        "context": "...生为鬼所惑告妗。妗疑之曰：“安有是..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 128,
+        "end": 129,
+        "context": "...：“安有是理？”红欲实其言，至一更..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 140,
+        "end": 141,
+        "context": "...言，至一更许，令生且出室。生惧，不..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 145,
+        "end": 146,
+        "context": "...许，令生且出室。生惧，不敢往。红曰..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 152,
+        "end": 153,
+        "context": "...。生惧，不敢往。红曰：“第往彼，妾..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 169,
+        "end": 170,
+        "context": "...将有为也。”因戒生曰：“今夜二鼓，..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 180,
+        "end": 181,
+        "context": "...“今夜二鼓，妾与妗来观。如彼来，妾..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 190,
+        "end": 191,
+        "context": "...观。如彼来，妾与妗远望，恐见其类娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 198,
+        "end": 199,
+        "context": "...妗远望，恐见其类娇则生疑矣。如索君..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 200,
+        "end": 201,
+        "context": "...望，恐见其类娇则生疑矣。如索君，君..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 218,
+        "end": 219,
+        "context": "...勿言似娘子也。”生勉强许之。"
+      }
+    ],
+    "195": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 9,
+        "end": 10,
+        "context": "...二更初，鬼果来。生虽与之对坐，心惊..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 24,
+        "end": 25,
+        "context": "...心惊股栗。未定间红、妗已至窗前，果..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 26,
+        "end": 27,
+        "context": "...股栗。未定间红、妗已至窗前，果见一..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 38,
+        "end": 39,
+        "context": "...前，果见一妇人。妗欲细视，红惧其事..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 43,
+        "end": 44,
+        "context": "...妇人。妗欲细视，红惧其事发露，因大..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 62,
+        "end": 63,
+        "context": "...趋入，鬼果不见。生初闻娇之言，且信..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 65,
+        "end": 66,
+        "context": "...鬼果不见。生初闻娇之言，且信且疑，..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 75,
+        "end": 76,
+        "context": "...言，且信且疑，及红抚窗，鬼遁灭迹，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 84,
+        "end": 85,
+        "context": "...抚窗，鬼遁灭迹，生方大悟。妗因询生..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 89,
+        "end": 90,
+        "context": "...灭迹，生方大悟。妗因询生曰：“适为..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 92,
+        "end": 93,
+        "context": "...生方大悟。妗因询生曰：“适为何人？..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 102,
+        "end": 103,
+        "context": "...：“适为何人？”生愧谢曰：“不知其..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 115,
+        "end": 116,
+        "context": "...“不知其鬼也，愿妗救我。”于是妗与..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 122,
+        "end": 123,
+        "context": "...愿妗救我。”于是妗与红谋，移生入中..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 124,
+        "end": 125,
+        "context": "...救我。”于是妗与红谋，移生入中堂。..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 128,
+        "end": 129,
+        "context": "...于是妗与红谋，移生入中堂。舅知之，..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 133,
+        "end": 134,
+        "context": "...谋，移生入中堂。舅知之，广求明师符..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 145,
+        "end": 146,
+        "context": "...广求明师符水以与生饮。生后卧病累日..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 148,
+        "end": 149,
+        "context": "...师符水以与生饮。生后卧病累日，亦寻..."
+      }
+    ],
+    "196": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 3,
+        "end": 4,
+        "context": "自尔，生起居皆在宅内。娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 11,
+        "end": 12,
+        "context": "...生起居皆在宅内。娇亦不以向日相弃介..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 30,
+        "end": 31,
+        "context": "...欢爱如平日，或至生室连夕，妗亦不知..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 35,
+        "end": 36,
+        "context": "...，或至生室连夕，妗亦不知也。生追思..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 41,
+        "end": 42,
+        "context": "...夕，妗亦不知也。生追思鬼惑之事，深..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 51,
+        "end": 52,
+        "context": "...思鬼惑之事，深得娇、红之救已，乃作..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 53,
+        "end": 54,
+        "context": "...惑之事，深得娇、红之救已，乃作望江..."
+      }
+    ],
+    "200": [
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 5,
+        "end": 6,
+        "context": "又两月余，妗以病死，娇哀毁殊..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 10,
+        "end": 11,
+        "context": "...月余，妗以病死，娇哀毁殊甚，几不堪..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 21,
+        "end": 22,
+        "context": "...殊甚，几不堪处。生见舅家事纷纭，乘..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 23,
+        "end": 24,
+        "context": "...，几不堪处。生见舅家事纷纭，乘间告..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 34,
+        "end": 35,
+        "context": "...纷纭，乘间告归。娇因谓生曰：“昔日..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 37,
+        "end": 38,
+        "context": "...乘间告归。娇因谓生曰：“昔日之别，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 117,
+        "end": 118,
+        "context": "...念妾勤心否乎？”生无言，但掩泪为别..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 131,
+        "end": 132,
+        "context": "...泪为别。明日，辞舅归至家中，父母闻..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 140,
+        "end": 141,
+        "context": "...归至家中，父母闻妗之亡，皆惊动嗟泣..."
+      }
+    ],
+    "201": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 5,
+        "end": 6,
+        "context": "明年六月，舅满任回，再过生门..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 12,
+        "end": 13,
+        "context": "...，舅满任回，再过生门迎宿，留住数日..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "妗",
+        "start": 23,
+        "end": 24,
+        "context": "...宿，留住数日。自妗之死，飞红专宠于..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 27,
+        "end": 29
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 32,
+        "end": 33,
+        "context": "...之死，飞红专宠于舅，因宛转为娇媒，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 38,
+        "end": 39,
+        "context": "...宠于舅，因宛转为娇媒，因与舅曰：“..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 43,
+        "end": 44,
+        "context": "...宛转为娇媒，因与舅曰：“夫人不幸先..."
+      },
+      {
+        "entity_id": "jhj-04",
+        "name": "夫人",
+        "start": 47,
+        "end": 49
+      },
+      {
+        "entity_id": "jhj-06",
+        "name": "善父",
+        "start": 54,
+        "end": 56
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "三哥",
+        "start": 69,
+        "end": 71
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 85,
+        "end": 86,
+        "context": "...其瓜期未及也。”舅欣然之，欲拉生去..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 92,
+        "end": 93,
+        "context": "...”舅欣然之，欲拉生去，生父不欲。生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 95,
+        "end": 96,
+        "context": "...然之，欲拉生去，生父不欲。生闻之，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 100,
+        "end": 101,
+        "context": "...生去，生父不欲。生闻之，心切意喜，..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 113,
+        "end": 114,
+        "context": "...切意喜，因乘间嘱红，俾舅再三拉之。..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 116,
+        "end": 117,
+        "context": "...，因乘间嘱红，俾舅再三拉之。舅如言..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 122,
+        "end": 123,
+        "context": "...，俾舅再三拉之。舅如言，力与生父言..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 128,
+        "end": 129,
+        "context": "...之。舅如言，力与生父言之，父不得已..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 140,
+        "end": 141,
+        "context": "...，父不得已，乃令生行，遂同到舅家。..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 146,
+        "end": 147,
+        "context": "...乃令生行，遂同到舅家。住两月，舅即..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 153,
+        "end": 154,
+        "context": "...到舅家。住两月，舅即回再调任计，谓..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 162,
+        "end": 163,
+        "context": "...即回再调任计，谓生曰：“家中事绪繁..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "三哥",
+        "start": 180,
+        "end": 182
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 205,
+        "end": 206,
+        "context": "...，当竭力助行。”生诺之，舅遂行。生..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 209,
+        "end": 210,
+        "context": "...助行。”生诺之，舅遂行。生厚赂舅之..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 213,
+        "end": 214,
+        "context": "...生诺之，舅遂行。生厚赂舅之左右，莫..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 216,
+        "end": 217,
+        "context": "...，舅遂行。生厚赂舅之左右，莫不欢悦..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 226,
+        "end": 227,
+        "context": "...左右，莫不欢悦。生因与娇绝无间隔，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 229,
+        "end": 230,
+        "context": "...莫不欢悦。生因与娇绝无间隔，院宇深..."
+      }
+    ],
+    "202": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 4,
+        "end": 5,
+        "context": "踰半载，舅以举员未足，再调..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 22,
+        "end": 23,
+        "context": "...州倅以归。左右得生之赂，加以事大体..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 42,
+        "end": 43,
+        "context": "...敢言及之者，唯于舅前为生延誉。舅归..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 45,
+        "end": 46,
+        "context": "...之者，唯于舅前为生延誉。舅归之后，..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 49,
+        "end": 50,
+        "context": "...于舅前为生延誉。舅归之后，见生经理..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 55,
+        "end": 56,
+        "context": "...誉。舅归之后，见生经理其家，事事有..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 67,
+        "end": 68,
+        "context": "...家，事事有伦，知生之才，能干有余，..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 99,
+        "end": 100,
+        "context": "...日背亲之谋，间使红委曲问生。"
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 103,
+        "end": 104,
+        "context": "...谋，间使红委曲问生。"
+      }
+    ],
+    "203": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 3,
+        "end": 4,
+        "context": "一夕，生方与娇闲坐，红趋..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 6,
+        "end": 7,
+        "context": "一夕，生方与娇闲坐，红趋至拜贺..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 10,
+        "end": 11,
+        "context": "...，生方与娇闲坐，红趋至拜贺曰：“郎..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 35,
+        "end": 36,
+        "context": "...谐矣，敢不贺？”娇询之，红曰：“舅..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 39,
+        "end": 40,
+        "context": "...不贺？”娇询之，红曰：“舅又有结好..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 43,
+        "end": 44,
+        "context": "...娇询之，红曰：“舅又有结好之意，使..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 67,
+        "end": 68,
+        "context": "...郞君之不从也。”娇曰：“天果不违人..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 90,
+        "end": 91,
+        "context": "...，明灯达旦忘寐。生赋内家娇词以相庆..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 94,
+        "end": 95,
+        "context": "...旦忘寐。生赋内家娇词以相庆。"
+      }
+    ],
+    "207": [
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 3,
+        "end": 4,
+        "context": "是夕，红反命于舅曰：“生..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 7,
+        "end": 8,
+        "context": "是夕，红反命于舅曰：“生意无不可..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 11,
+        "end": 12,
+        "context": "...红反命于舅曰：“生意无不可也。”遂..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 24,
+        "end": 25,
+        "context": "...也。”遂立媒遣之生家，生父母亦允许..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 27,
+        "end": 28,
+        "context": "...遂立媒遣之生家，生父母亦允许，且曰..."
+      }
+    ],
+    "208": [
+      {
+        "entity_id": "jhj-12",
+        "name": "丁怜怜",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 6,
+        "end": 7,
+        "context": "丁怜怜者，自生别后，久之，一入..."
+      },
+      {
+        "entity_id": "jhj-17",
+        "name": "帅府",
+        "start": 15,
+        "end": 17
+      },
+      {
+        "entity_id": "jhj-14",
+        "name": "帅子",
+        "start": 32,
+        "end": 34
+      },
+      {
+        "entity_id": "jhj-12",
+        "name": "怜怜",
+        "start": 38,
+        "end": 40
+      },
+      {
+        "entity_id": "jhj-14",
+        "name": "帅子",
+        "start": 45,
+        "end": 47
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 72,
+        "end": 73,
+        "context": "...：“有之。”因指娇像曰：“闻此于己..."
+      },
+      {
+        "entity_id": "jhj-14",
+        "name": "帅子",
+        "start": 125,
+        "end": 127
+      },
+      {
+        "entity_id": "jhj-14",
+        "name": "帅子",
+        "start": 161,
+        "end": 163
+      },
+      {
+        "entity_id": "jhj-14",
+        "name": "帅子",
+        "start": 192,
+        "end": 194
+      }
+    ],
+    "209": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 0,
+        "end": 1,
+        "context": "娇夜持帅书至生室，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 6,
+        "end": 7,
+        "context": "娇夜持帅书至生室，告曰：“前日..."
+      },
+      {
+        "entity_id": "jhj-14",
+        "name": "帅子",
+        "start": 21,
+        "end": 23
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 44,
+        "end": 45,
+        "context": "...。兄何以为计？”生曰：“事在他日，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 59,
+        "end": 60,
+        "context": "...日，当徐图之。”娇自是见生愈密，然..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 63,
+        "end": 64,
+        "context": "...图之。”娇自是见生愈密，然一相遇，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 79,
+        "end": 80,
+        "context": "...，则惨惨不乐。平生善歌，每作哀怨之..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 103,
+        "end": 104,
+        "context": "...，或至流涕。虽与生至相得，未尝对生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 111,
+        "end": 112,
+        "context": "...生至相得，未尝对生一歌。生或潜听，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 115,
+        "end": 116,
+        "context": "...，未尝对生一歌。生或潜听，娇觉之，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 120,
+        "end": 121,
+        "context": "...一歌。生或潜听，娇觉之，则又中辍，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 129,
+        "end": 130,
+        "context": "...觉之，则又中辍，生每以为嫌。至是，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 138,
+        "end": 139,
+        "context": "...每以为嫌。至是，生不请自歌，词一丛..."
+      }
+    ],
+    "212": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生平生嗜好有不能致..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 2,
+        "end": 3,
+        "context": "生平生嗜好有不能致者，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 11,
+        "end": 12,
+        "context": "...嗜好有不能致者，娇广用金玉售以遗生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 19,
+        "end": 20,
+        "context": "...娇广用金玉售以遗生。"
+      }
+    ],
+    "213": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 11,
+        "end": 12,
+        "context": "...家宴罢，至就寝，生被酒，未能卧，娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 19,
+        "end": 20,
+        "context": "...生被酒，未能卧，娇秉烛侍侧。生从容..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 25,
+        "end": 26,
+        "context": "...卧，娇秉烛侍侧。生从容问曰：“尔来..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 43,
+        "end": 44,
+        "context": "...我，何益厚也？”娇曰：“始者妾谓可..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 83,
+        "end": 84,
+        "context": "...身，何足以谢？”生大感恸。居数日，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 92,
+        "end": 93,
+        "context": "...大感恸。居数日，娇忽卧病，不得与生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 100,
+        "end": 101,
+        "context": "...娇忽卧病，不得与生会者仅二月。"
+      }
+    ],
+    "214": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 3,
+        "end": 4,
+        "context": "一日，舅出谒，生厚赂左右..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 7,
+        "end": 8,
+        "context": "一日，舅出谒，生厚赂左右，欲一见..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 16,
+        "end": 17,
+        "context": "...厚赂左右，欲一见娇。左右扶娇至生室..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 21,
+        "end": 22,
+        "context": "...欲一见娇。左右扶娇至生室之侧，生迎..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 23,
+        "end": 24,
+        "context": "...见娇。左右扶娇至生室之侧，生迎与相..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 28,
+        "end": 29,
+        "context": "...扶娇至生室之侧，生迎与相见，呜咽不..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 42,
+        "end": 43,
+        "context": "...呜咽不已。良久，娇乃曰：“乐极生悲..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 49,
+        "end": 50,
+        "context": "...，娇乃曰：“乐极生悲，俗语不诬。妾..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 64,
+        "end": 65,
+        "context": "...。妾病不能扶持，生愿不谐，死亦从兄..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 85,
+        "end": 86,
+        "context": "...恤也。”语竟，倚生之怀，似无所主。..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 106,
+        "end": 107,
+        "context": "...而入，久之方醒。生亦自此闷闷，作事..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 133,
+        "end": 134,
+        "context": "...所为，旋踵而忘，舅甚怪之。"
+      }
+    ],
+    "215": [
+      {
+        "entity_id": "jhj-14",
+        "name": "帅子",
+        "start": 4,
+        "end": 6
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 12,
+        "end": 13,
+        "context": "...帅子纳币促亲期，舅许之。娇病少瘳，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 16,
+        "end": 17,
+        "context": "...促亲期，舅许之。娇病少瘳，因他事怒..."
+      },
+      {
+        "entity_id": "jhj-10",
+        "name": "绿英",
+        "start": 27,
+        "end": 29
+      },
+      {
+        "entity_id": "jhj-10",
+        "name": "绿英",
+        "start": 30,
+        "end": 32
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 38,
+        "end": 39,
+        "context": "...绿英怀恨，乘间以娇平日所为之事从实..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 48,
+        "end": 49,
+        "context": "...日所为之事从实告舅。舅怒，实于红，..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 50,
+        "end": 51,
+        "context": "...为之事从实告舅。舅怒，实于红，将治..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 55,
+        "end": 56,
+        "context": "...告舅。舅怒，实于红，将治之。红诒曰..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 61,
+        "end": 62,
+        "context": "...实于红，将治之。红诒曰：“小娘子读..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 114,
+        "end": 116
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 142,
+        "end": 143,
+        "context": "...入不敢入，未尝与娇一语戏狎。倘有是..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 188,
+        "end": 189,
+        "context": "...为，此不美也。”舅方宠任飞红，信其..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 192,
+        "end": 194
+      }
+    ],
+    "216": [
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 10,
+        "end": 11,
+        "context": "...度势不可留，乃告娇曰：“今日之事，..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 19,
+        "end": 20,
+        "context": "...曰：“今日之事，舅知之矣，行计不可..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 65,
+        "end": 66,
+        "context": "...一首寓好事近，与娇为别。"
+      }
+    ],
+    "220": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 0,
+        "end": 1,
+        "context": "娇览词怒曰：“兄丈..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 68,
+        "end": 69,
+        "context": "...。”因掩面大恸。生方悟，去留未决。"
+      }
+    ],
+    "221": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 16,
+        "end": 17,
+        "context": "...疾，遣仆马促回。生使人候娇，不得已..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 20,
+        "end": 21,
+        "context": "...马促回。生使人候娇，不得已，入谒舅..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 28,
+        "end": 29,
+        "context": "...娇，不得已，入谒舅告别。舅时坐中堂..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 32,
+        "end": 33,
+        "context": "...已，入谒舅告别。舅时坐中堂，娇闻之..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 38,
+        "end": 39,
+        "context": "...别。舅时坐中堂，娇闻之，出立舅后，..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 44,
+        "end": 45,
+        "context": "...堂，娇闻之，出立舅后，回目伫视，不..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 58,
+        "end": 59,
+        "context": "...视，不能出半语。舅曰：“子归后，府..."
+      },
+      {
+        "entity_id": "jhj-15",
+        "name": "府君",
+        "start": 66,
+        "end": 68
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 75,
+        "end": 77
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 93,
+        "end": 94,
+        "context": "...纭，无执干者。”生辞曰：“令爱亲期..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "纯",
+        "start": 105,
+        "end": 106,
+        "context": "...“令爱亲期以近，纯归侍亦须累月，又..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 131,
+        "end": 132,
+        "context": "...，重会未可知也。舅宜善自爱。”生因..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 138,
+        "end": 139,
+        "context": "...。舅宜善自爱。”生因再拜。舅曰：“..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 143,
+        "end": 144,
+        "context": "...爱。”生因再拜。舅曰：“娇娘在近出..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 147,
+        "end": 149
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 169,
+        "end": 170,
+        "context": "...必相会。因呼出别生。娇闻语，洒泪不..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 171,
+        "end": 172,
+        "context": "...会。因呼出别生。娇闻语，洒泪不能止..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 182,
+        "end": 183,
+        "context": "...，洒泪不能止，惧舅见之，不敢前，背..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 202,
+        "end": 203,
+        "context": "...，再四呼之不至。生遂别舅而归。娇自..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 205,
+        "end": 206,
+        "context": "...呼之不至。生遂别舅而归。娇自生去，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 209,
+        "end": 210,
+        "context": "...。生遂别舅而归。娇自生去，日夜悲泣..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 211,
+        "end": 212,
+        "context": "...遂别舅而归。娇自生去，日夜悲泣，未..."
+      }
+    ],
+    "222": [
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 0,
+        "end": 1,
+        "context": "红乃潜书促生来，使..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 5,
+        "end": 6,
+        "context": "红乃潜书促生来，使与为决。生..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 13,
+        "end": 14,
+        "context": "...生来，使与为决。生得书，以无故不敢..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 32,
+        "end": 33,
+        "context": "...母，乃夜遁，潜至娇之门，住两日，舅..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 40,
+        "end": 41,
+        "context": "...娇之门，住两日，舅亦不知也。生时舣..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 46,
+        "end": 47,
+        "context": "...日，舅亦不知也。生时舣舟岸下，冀一..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 56,
+        "end": 57,
+        "context": "...舣舟岸下，冀一见娇后即归，盖虑父母..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 76,
+        "end": 77,
+        "context": "...必获重责。明日，舅送旧守出于郊外，..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 86,
+        "end": 87,
+        "context": "...旧守出于郊外，时红乃与娇私出，即上..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 89,
+        "end": 90,
+        "context": "...于郊外，时红乃与娇私出，即上生舟，..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 95,
+        "end": 96,
+        "context": "...乃与娇私出，即上生舟，娇执生手大恸..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 98,
+        "end": 99,
+        "context": "...私出，即上生舟，娇执生手大恸曰：“..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 100,
+        "end": 101,
+        "context": "...，即上生舟，娇执生手大恸曰：“即不..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 208,
+        "end": 209,
+        "context": "...念。”因出断袖还生曰：“谢兄厚恩，..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 233,
+        "end": 234,
+        "context": "...得乎？”哭愈恸，红亦泪下。久之，红..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 241,
+        "end": 242,
+        "context": "...红亦泪下。久之，红惧有他变，诈语娇..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 249,
+        "end": 250,
+        "context": "...红惧有他变，诈语娇曰：“舅将至矣，..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 253,
+        "end": 254,
+        "context": "...变，诈语娇曰：“舅将至矣，宜速登岸..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 264,
+        "end": 265,
+        "context": "...矣，宜速登岸。”娇含泪口占一词以赠..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 273,
+        "end": 274,
+        "context": "...含泪口占一词以赠生。"
+      }
+    ],
+    "229": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生得娇诗词，揖别归..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 2,
+        "end": 3,
+        "context": "生得娇诗词，揖别归舟而..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 13,
+        "end": 14,
+        "context": "...，揖别归舟而去。红扶娇登岸，但见舟..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 15,
+        "end": 16,
+        "context": "...别归舟而去。红扶娇登岸，但见舟人拨..."
+      }
+    ],
+    "230": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生归，枕席上无不流..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 11,
+        "end": 12,
+        "context": "...枕席上无不流涕。娇之佳期已逼，乃托..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 39,
+        "end": 40,
+        "context": "...求退亲。父迫之，娇引刀自截，左右救..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 64,
+        "end": 65,
+        "context": "...食数日，不能起。红委曲开谕之曰：“..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 76,
+        "end": 77,
+        "context": "...谕之曰：“娘子平生俊快，岂不暗晓世..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 103,
+        "end": 105
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 157,
+        "end": 159
+      },
+      {
+        "entity_id": "jhj-14",
+        "name": "帅子",
+        "start": 181,
+        "end": 183
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 201,
+        "end": 202,
+        "context": "...是，亦无负矣。”娇曰：“美则美耳，..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 227,
+        "end": 228,
+        "context": "...，吾志不易也。”红又诈为娇旧遗生香..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 231,
+        "end": 232,
+        "context": "...易也。”红又诈为娇旧遗生香珮，下结..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 234,
+        "end": 235,
+        "context": "...”红又诈为娇旧遗生香珮，下结以破环..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 247,
+        "end": 248,
+        "context": "...结以破环只钗，谓生遣遗娇，因言已结..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 250,
+        "end": 251,
+        "context": "...环只钗，谓生遣遗娇，因言已结它姻之..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 264,
+        "end": 265,
+        "context": "...它姻之意以相绝。娇见之泣下曰：“相..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 277,
+        "end": 279
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 324,
+        "end": 326
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 337,
+        "end": 339
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红娘子",
+        "start": 372,
+        "end": 375
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 393,
+        "end": 395
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 403,
+        "end": 404,
+        "context": "...也。”遂不复言。舅闻而亦怜之，但曰..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 426,
+        "end": 427,
+        "context": "...，无可奈何。”遣红辈百端为之开释，..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 440,
+        "end": 441,
+        "context": "...开释，终莫能悟。娇遂吟诗二首，寄与..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 449,
+        "end": 451
+      }
+    ],
+    "234": [
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 5,
+        "end": 6,
+        "context": "间隔数日，娇竟以忧卒。生接寄..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 11,
+        "end": 12,
+        "context": "...日，娇竟以忧卒。生接寄来诗章方晓。..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 21,
+        "end": 22,
+        "context": "...寄来诗章方晓。而娇之讣音随至，生茫..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 28,
+        "end": 29,
+        "context": "...而娇之讣音随至，生茫然自失，对景伤..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇娘",
+        "start": 61,
+        "end": 63
+      }
+    ],
+    "238": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生兄纶见此词尾句，..."
+      },
+      {
+        "entity_id": "jhj-07",
+        "name": "兄纶",
+        "start": 1,
+        "end": 3
+      }
+    ],
+    "244": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 0,
+        "end": 1,
+        "context": "生题诗毕，索娇所自..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 6,
+        "end": 7,
+        "context": "生题诗毕，索娇所自赠香罗帕，自..."
+      },
+      {
+        "entity_id": "jhj-07",
+        "name": "兄纶",
+        "start": 30,
+        "end": 32
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 33,
+        "end": 34,
+        "context": "...觉，救免。兄纶与生之素识，皆来劝解..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 91,
+        "end": 92,
+        "context": "...人，何必如是？”生色变气逆，不能即..."
+      },
+      {
+        "entity_id": "jhj-07",
+        "name": "二哥",
+        "start": 124,
+        "end": 126
+      },
+      {
+        "entity_id": "jhj-15",
+        "name": "大人",
+        "start": 168,
+        "end": 170
+      },
+      {
+        "entity_id": "jhj-07",
+        "name": "兄纶",
+        "start": 179,
+        "end": 181
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "纯",
+        "start": 191,
+        "end": 192,
+        "context": "...“双亲年高侍养，纯不孝，不能酧罔极..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 242,
+        "end": 243,
+        "context": "...大恸，即日驰书告舅。"
+      }
+    ],
+    "245": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 0,
+        "end": 1,
+        "context": "舅得书，飞红辈知之..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "飞红",
+        "start": 4,
+        "end": 6
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 15,
+        "end": 16,
+        "context": "...知之，举家号泣。舅因呼红痛责之曰：..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 18,
+        "end": 19,
+        "context": "...举家号泣。舅因呼红痛责之曰：“往时..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 53,
+        "end": 54,
+        "context": "...此，皆汝之咎。”红不能对，因伏地请..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 67,
+        "end": 68,
+        "context": "...伏地请罪。久之，舅意稍解，乃曰：“..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 106,
+        "end": 107,
+        "context": "...”因痛自悔，又谓红曰：“申生丰仪如..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "申生",
+        "start": 110,
+        "end": 112
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 139,
+        "end": 140,
+        "context": "...犹怜，况老奴乎？生前之愿，既已违之..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 160,
+        "end": 161,
+        "context": "...后之姻缘可也。”红曰：“然则如之何..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 171,
+        "end": 172,
+        "context": "...“然则如之何？”舅沉吟半晌，曰：“..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 186,
+        "end": 187,
+        "context": "...：“我今复书，举娇柩以归于申家得合..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 216,
+        "end": 217,
+        "context": "...于泉下也必矣。”红曰：“然。”"
+      }
+    ],
+    "246": [
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 10,
+        "end": 11,
+        "context": "...复书，以此言告于生之父母，许焉。越..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 30,
+        "end": 31,
+        "context": "...吉日，戒严，遂舁娇柩以归生家。舅书..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 34,
+        "end": 35,
+        "context": "...严，遂舁娇柩以归生家。舅书自悔责，..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 37,
+        "end": 38,
+        "context": "...舁娇柩以归生家。舅书自悔责，且谢两..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 54,
+        "end": 55,
+        "context": "...背姻盟之非，仍遣红来吊慰，营办丧事..."
+      }
+    ],
+    "247": [
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 3,
+        "end": 4,
+        "context": "葬毕，红告归，抵舍之。明..."
+      },
+      {
+        "entity_id": "jhj-06",
+        "name": "舍",
+        "start": 8,
+        "end": 9,
+        "context": "葬毕，红告归，抵舍之。明日，因与小..."
+      },
+      {
+        "entity_id": "jhj-08",
+        "name": "小慧",
+        "start": 16,
+        "end": 18
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 19,
+        "end": 20,
+        "context": "...明日，因与小慧过娇寝所，恍惚见娇与..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 26,
+        "end": 27,
+        "context": "...过娇寝所，恍惚见娇与生在室，相对笑..."
+      },
+      {
+        "entity_id": "jhj-01",
+        "name": "生",
+        "start": 28,
+        "end": 29,
+        "context": "...寝所，恍惚见娇与生在室，相对笑语。..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 37,
+        "end": 38,
+        "context": "...在室，相对笑语。娇谓红曰：“丧事谢..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 39,
+        "end": 40,
+        "context": "...，相对笑语。娇谓红曰：“丧事谢汝远..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 167,
+        "end": 168,
+        "context": "...会也。”语未终，红且惊且喜，仓皇告..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 176,
+        "end": 177,
+        "context": "...且惊且喜，仓皇告舅。舅复与往寝所物..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 178,
+        "end": 179,
+        "context": "...且喜，仓皇告舅。舅复与往寝所物色之..."
+      }
+    ],
+    "251": [
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 0,
+        "end": 1,
+        "context": "舅见此词，不觉哀悼..."
+      },
+      {
+        "entity_id": "jhj-03",
+        "name": "舅",
+        "start": 25,
+        "end": 26,
+        "context": "...半淡，寻亦灭去。舅与红辈皆惊异嗟叹..."
+      },
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 27,
+        "end": 28,
+        "context": "...，寻亦灭去。舅与红辈皆惊异嗟叹而已..."
+      }
+    ],
+    "252": [
+      {
+        "entity_id": "jhj-05",
+        "name": "红",
+        "start": 9,
+        "end": 10,
+        "context": "...明年清明日，追思红见娇之事，呼仆命..."
+      },
+      {
+        "entity_id": "jhj-02",
+        "name": "娇",
+        "start": 11,
+        "end": 12,
+        "context": "...清明日，追思红见娇之事，呼仆命骑往..."
+      }
+    ]
+  }
+};
